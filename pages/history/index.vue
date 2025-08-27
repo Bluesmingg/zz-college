@@ -79,6 +79,9 @@
 				<view class="flex15 tr th  txt-color-blue">
 					平均
 				</view>
+				<view class="flex20 tr th  txt-color-ograng">
+					录取人数
+				</view>
 				<view class="flex20 tr th ">
 					最低分位次
 				</view>
@@ -99,6 +102,9 @@
 					</view>
 					<view class="flex15 txt-color-blue tc">
 						{{ item.avgScore || 0}}
+					</view>
+					<view class="flex20 txt-color-ograng tc">
+						{{ item.quota || 0}}
 					</view>
 					<view class="flex20 tc">
 						{{ item.controlScoreLow || 0}}

@@ -184,7 +184,7 @@
 					</view>
 					<scroll-view scroll-y="true" scroll-x="true" :show-scrollbar="false" class="scroll-view">
 						<view class="flex bsb img-box mlr12 mt24">
-							<image v-for="(itemChild, indexChild) in jsonData.imageList" :key="indexChild" @click.stop="previewImage(itemChild.imageUrl, item.children)" class="img-list" :src="itemChild.imageUrl" mode="aspectFill"></image>
+							<image v-for="(itemChild, indexChild) in jsonData.imageList" :key="indexChild" @click.stop="previewImage(itemChild.imageUrl, jsonData.imageList)" class="img-list" :src="itemChild.imageUrl" mode="aspectFill"></image>
 						</view>
 					</scroll-view>
 				</view>
