@@ -1,0 +1,1 @@
+<view class="content"> 学校 <tabbar wx:if="{{a}}" u-i="1a554707-0" bind:__l="__l" u-p="{{a}}"/></view>

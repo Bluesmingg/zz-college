@@ -1,0 +1,78 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/majors/index",
+    "pages/enrollment/index",
+    "pages/school/index",
+    "pages/mine/index",
+    "pages/majorsInfo/index",
+    "pages/article/index",
+    "pages/admission/index",
+    "pages/history/index",
+    "pages/school/info",
+    "pages/contact/index",
+    "pages/plan/index",
+    "pages/verify/index",
+    "pages/contact/detail",
+    "pages/notice/index",
+    "pages/landscape/index",
+    "pages/landscape/test",
+    "pages/questions/index",
+    "pages/mine/webview",
+    "pages/majorsInfo/list",
+    "pages/majors/indexDetail",
+    "pages/video/index",
+    "pages/majorsInfo/listTabbar",
+    "pages/admission/list"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "uni-app",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "tabBar": {
+    "custom": true,
+    "color": "#333333",
+    "selectedColor": "#00618E",
+    "borderStyle": "black",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "iconPath": "static/image/home.png",
+        "selectedIconPath": "static/image/home-select.png",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/majorsInfo/listTabbar",
+        "iconPath": "/static/image/major.png",
+        "selectedIconPath": "/static/image/major-select.png",
+        "text": "学院专业"
+      },
+      {
+        "pagePath": "pages/school/index",
+        "iconPath": "/static/image/major.png",
+        "selectedIconPath": "/static/image/major-select.png",
+        "text": "学校"
+      },
+      {
+        "pagePath": "pages/admission/list",
+        "iconPath": "/static/image/status.png",
+        "selectedIconPath": "/static/image/status-select.png",
+        "text": "招生状态"
+      },
+      {
+        "pagePath": "pages/mine/index",
+        "iconPath": "/static/image/mine.png",
+        "selectedIconPath": "/static/image/mine-select.png",
+        "text": "我的"
+      }
+    ]
+  },
+  "requiredPrivateInfos": [
+    "chooseLocation",
+    "getLocation"
+  ],
+  "usingComponents": {}
+}

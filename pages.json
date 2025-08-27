@@ -1,0 +1,225 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "首页",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/majors/index",
+			"style": {
+				"navigationBarTitleText": "学校专业",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/enrollment/index",
+			"style": {
+				"navigationBarTitleText": "uni-app"
+			}
+		},
+		{
+			"path": "pages/school/index",
+			"style": {
+				"navigationBarTitleText": "uni-app"
+			}
+		},
+		{
+			"path": "pages/mine/index",
+			"style": {
+				"navigationBarTitleText": "我的",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/majorsInfo/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "专业介绍"
+			}
+		},
+		{
+			"path" : "pages/article/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "文章详情"
+			}
+		},
+		{
+			"path" : "pages/admission/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "招生政策"
+			}
+		},
+		{
+			"path" : "pages/history/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "历年分数"
+			}
+		},
+		{
+			"path" : "pages/school/info",
+			"style" : 
+			{
+				"navigationBarTitleText" : "学校概况"
+			}
+		},
+		{
+			"path" : "pages/contact/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "联系方式",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/plan/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "招生计划"
+			}
+		},
+		{
+			"path" : "pages/verify/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "人身核验",
+				"usingComponents": {
+					"verify-mp": "/wxcomponents/verify_mpsdk/indexCom"
+				}
+			}
+		},
+		{
+			"path" : "pages/contact/detail",
+			"style" : 
+			{
+				"navigationBarTitleText" : "联系招办",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/notice/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "录取通知"
+			}
+		},
+		{
+			"path" : "pages/landscape/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "校园风光"
+			}
+		},
+		{
+			"path" : "pages/landscape/test",
+			"style" : 
+			{
+				"navigationBarTitleText" : "加载中"
+			}
+		},
+		{
+			"path" : "pages/questions/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "常见问题",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/mine/webview",
+			"style" : 
+			{
+				"navigationBarTitleText" : "webview"
+			}
+		},
+		{
+			"path" : "pages/majorsInfo/list",
+			"style" : 
+			{
+				"navigationBarTitleText" : "院系专业",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path" : "pages/majors/indexDetail",
+			"style" : 
+			{
+				"navigationBarTitleText" : "院系专业"
+			}
+		},
+		{
+			"path" : "pages/video/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "加载中"
+			}
+		},
+		{
+			"path" : "pages/majorsInfo/listTabbar",
+			"style" : 
+			{
+				"navigationBarTitleText" : "学院专业"
+			}
+		},
+		{
+			"path" : "pages/admission/list",
+			"style" : 
+			{
+				"navigationBarTitleText" : "加载中"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"uniIdRouter": {},
+	"tabBar": {
+		"custom": true,  // 关键配置：启用自定义 tabBar
+		"color": "#333333",
+		"selectedColor": "#00618E",
+		"borderStyle": "black",
+		"backgroundColor": "#ffffff",
+		"list": [{
+			"pagePath": "pages/index/index",
+			"iconPath": "static/image/home.png",
+			"selectedIconPath": "static/image/home-select.png",
+			"text": "首页"
+		}, {
+			"pagePath": "pages/majorsInfo/listTabbar",
+			"iconPath": "/static/image/major.png",
+			"selectedIconPath": "/static/image/major-select.png",
+			"text": "学院专业"
+		}, {
+			"pagePath": "pages/school/index",
+			"iconPath": "/static/image/major.png",
+			"selectedIconPath": "/static/image/major-select.png",
+			"text": "学校"
+		}, {
+			"pagePath": "pages/admission/list",
+			"iconPath": "/static/image/status.png",
+			"selectedIconPath": "/static/image/status-select.png",
+			"text": "招生状态"
+		}, {
+			"pagePath": "pages/mine/index",
+			"iconPath": "/static/image/mine.png",
+			"selectedIconPath": "/static/image/mine-select.png",
+			"text": "我的"
+		}]
+	},
+	"easycom": {
+		"autoscan": true,
+		"custom": {
+			"^u--(.*)": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue",
+			"^up-(.*)": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue",
+			"^u-([^-].*)": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue"
+		}
+	}
+}

@@ -1,0 +1,276 @@
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.mlr24.data-v-ab8dee7b {
+  margin: 0 6.4vw;
+}
+.mlr12.data-v-ab8dee7b {
+  margin: 0 3.2vw;
+}
+.mlr16.data-v-ab8dee7b {
+  margin-left: 4.2666666667vw;
+  margin-right: 4.2666666667vw;
+}
+.mt24.data-v-ab8dee7b {
+  margin-top: 6.4vw;
+}
+.mb24.data-v-ab8dee7b {
+  margin-bottom: 6.4vw;
+}
+.ml24.data-v-ab8dee7b {
+  margin-left: 6.4vw;
+}
+.mr24.data-v-ab8dee7b {
+  margin-right: 3.2vw;
+}
+.mt12.data-v-ab8dee7b {
+  margin-top: 3.2vw;
+}
+.mt16.data-v-ab8dee7b {
+  margin-top: 4.2666666667vw;
+}
+.mt4.data-v-ab8dee7b {
+  margin-top: 1.0666666667vw;
+}
+.mr6.data-v-ab8dee7b {
+  margin-right: 1.6vw;
+}
+.ml12.data-v-ab8dee7b {
+  margin-left: 3.2vw;
+}
+.mr12.data-v-ab8dee7b {
+  margin-right: 3.2vw !important;
+}
+.p12.data-v-ab8dee7b {
+  padding: 3.2vw;
+}
+.p24.data-v-ab8dee7b {
+  padding: 6.4vw;
+}
+.p16.data-v-ab8dee7b {
+  padding: 4.2666666667vw;
+}
+.plr16.data-v-ab8dee7b {
+  padding-left: 4.2666666667vw;
+  padding-right: 4.2666666667vw;
+}
+.plr12.data-v-ab8dee7b {
+  padding-left: 3.2vw;
+  padding-right: 3.2vw;
+}
+.plr6.data-v-ab8dee7b {
+  padding-left: 1.6vw;
+  padding-right: 1.6vw;
+}
+.pl12.data-v-ab8dee7b {
+  padding-left: 3.2vw;
+}
+.ptb12.data-v-ab8dee7b {
+  padding-top: 3.2vw;
+  padding-bottom: 3.2vw;
+}
+.ptb16.data-v-ab8dee7b {
+  padding-top: 4.2666666667vw;
+  padding-bottom: 4.2666666667vw;
+}
+.br16.data-v-ab8dee7b {
+  border-radius: 4.2666666667vw;
+}
+.br12.data-v-ab8dee7b {
+  border-radius: 3.2vw;
+}
+.br100.data-v-ab8dee7b {
+  border-radius: 100%;
+}
+.bgw.data-v-ab8dee7b {
+  background: #ffffff;
+}
+.bgg.data-v-ab8dee7b {
+  background-color: #F0F3F5;
+}
+.fz12.data-v-ab8dee7b {
+  font-size: 3.2vw !important;
+}
+.fz14.data-v-ab8dee7b {
+  font-size: 3.7333333333vw !important;
+}
+.fz16.data-v-ab8dee7b {
+  font-size: 4.2666666667vw !important;
+}
+.fz20.data-v-ab8dee7b {
+  font-size: 5.3333333333vw !important;
+}
+.fz28.data-v-ab8dee7b {
+  font-size: 7.4666666667vw !important;
+}
+.fw.data-v-ab8dee7b {
+  font-weight: bold;
+}
+.nfw.data-v-ab8dee7b {
+  font-weight: normal !important;
+}
+.flex.data-v-ab8dee7b {
+  display: flex;
+}
+.flex1.data-v-ab8dee7b {
+  flex: 1;
+}
+.jsp.data-v-ab8dee7b {
+  justify-content: space-between;
+}
+.jsa.data-v-ab8dee7b {
+  justify-content: space-around;
+}
+.jc.data-v-ab8dee7b {
+  justify-content: center;
+}
+.alc.data-v-ab8dee7b {
+  align-items: center;
+}
+image.data-v-ab8dee7b {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+.ovh.data-v-ab8dee7b {
+  overflow: hidden;
+}
+.text-color.data-v-ab8dee7b {
+  color: #333;
+}
+.text-color-666.data-v-ab8dee7b {
+  color: #666;
+}
+.text-color-grey.data-v-ab8dee7b {
+  color: #999;
+}
+.text-color-c.data-v-ab8dee7b {
+  color: #E19559;
+}
+.bsb.data-v-ab8dee7b {
+  box-sizing: border-box;
+}
+.lh22.data-v-ab8dee7b {
+  line-height: 5.8666666667vw;
+}
+.lh40.data-v-ab8dee7b {
+  line-height: 10.6666666667vw;
+}
+.lh34.data-v-ab8dee7b {
+  line-height: 9.0666666667vw;
+}
+.line.data-v-ab8dee7b {
+  border-top: 0.2666666667vw dashed #00618E !important;
+  height: 0;
+}
+.tc.data-v-ab8dee7b {
+  text-align: center;
+}
+.flex40.data-v-ab8dee7b {
+  flex: 0 0 40%;
+}
+.flex60.data-v-ab8dee7b {
+  flex: 0 0 60%;
+}
+.flex70.data-v-ab8dee7b {
+  flex: 0 0 70%;
+}
+.flex15.data-v-ab8dee7b {
+  flex: 0 0 15%;
+}
+.flex80.data-v-ab8dee7b {
+  flex: 0 0 80%;
+}
+.flex20.data-v-ab8dee7b {
+  flex: 0 0 20%;
+}
+.txt-color-ograng.data-v-ab8dee7b {
+  color: #FF9933;
+}
+.txt-color-success.data-v-ab8dee7b {
+  color: #00CC87;
+}
+.txt-color-blue.data-v-ab8dee7b {
+  color: #00618E;
+}
+.pr.data-v-ab8dee7b {
+  position: relative;
+}
+.pa.data-v-ab8dee7b {
+  position: absolute;
+}
+.text-baseline.data-v-ab8dee7b {
+  vertical-align: baseline;
+}
+.flex-bottom.data-v-ab8dee7b {
+  display: flex;
+  align-items: flex-end;
+}
+.flex-stretch.data-v-ab8dee7b {
+  display: flex;
+  align-items: stretch;
+}
+.dib.data-v-ab8dee7b {
+  display: inline-block !important;
+}
+.u-notice.data-v-ab8dee7b {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+.u-notice__left-icon.data-v-ab8dee7b {
+  align-items: center;
+  margin-right: 5px;
+}
+.u-notice__right-icon.data-v-ab8dee7b {
+  margin-left: 5px;
+  align-items: center;
+}
+.u-notice__content.data-v-ab8dee7b {
+  text-align: right;
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  overflow: hidden;
+}
+.u-notice__content__text.data-v-ab8dee7b {
+  font-size: 14px;
+  color: #f9ae3d;
+  padding-left: 100%;
+  word-break: keep-all;
+  white-space: nowrap;
+  animation: u-loop-animation-ab8dee7b 10s linear infinite both;
+  display: flex;
+  flex-direction: row;
+}
+@keyframes u-loop-animation-ab8dee7b {
+0% {
+    transform: translate3d(0, 0, 0);
+}
+100% {
+    transform: translate3d(-100%, 0, 0);
+}
+}

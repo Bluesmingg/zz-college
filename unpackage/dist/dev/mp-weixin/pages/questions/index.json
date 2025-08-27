@@ -1,0 +1,10 @@
+{
+  "navigationBarTitleText": "常见问题",
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "u-navbar": "../../uni_modules/uview-plus/components/u-navbar/u-navbar",
+    "u-sticky": "../../uni_modules/uview-plus/components/u-sticky/u-sticky",
+    "up-empty": "../../uni_modules/uview-plus/components/u-empty/u-empty",
+    "up-search": "../../uni_modules/uview-plus/components/u-search/u-search"
+  }
+}
