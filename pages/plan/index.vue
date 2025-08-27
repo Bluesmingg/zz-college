@@ -65,12 +65,20 @@
 		<view class="th tr br-t fz16 fw tc lh40 bsb">
 			计划概况
 		</view>
-		<view class="tr br-b flex fz14 tc lh34 bsb fw">
+		<view class="th tr br-b flex fz14 tc lh34 bsb fw">
 			<view class="flex1">
 				专业数
 			</view>
 			<view class="flex1">
 				计划数
+			</view>
+		</view>
+		<view class="tr br-b flex fz14 tc lh34 bsb fw">
+			<view class="flex1">
+				{{ dataList.length }}
+			</view>
+			<view class="flex1">
+				{{ countData(dataList, 'quota') }}
 			</view>
 		</view>
 		<view class="th tr br-t fz16 fw tc lh40 bsb">
@@ -93,10 +101,10 @@
 					{{ item.major }}
 				</view>
 				<view class="flex20 tc">
-					{{ item.quota || 100 }}
+					{{ item.quota || 0 }}
 				</view>
 				<view class="flex20 tc">
-					{{ item.tuition || 10000 }}
+					{{ item.tuition || 0 }}
 				</view>
 			</view>
 		</view>
@@ -186,6 +194,9 @@
 			this.getEleHeight('.u-sticky-doc', 'tabHeight')	
 		},
 		methods: {
+			countData(data, field) {
+				return data.reduce((sum, item) => sum + item[field], 0)
+			},
 			initSearch() {
 				let defaultData = {
 					area: '广西壮族自治区',
