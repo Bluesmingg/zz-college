@@ -2,7 +2,7 @@
 	<view class="p12 bsb w100">
 		<view class="mb24" v-for="(item, index) in dataList.children">
 			<view class="rs-img br16 pr ovh" v-if="!item.isPlay" @click="onHandlePlay(item.param, index), item.isPlay = true">
-				<image :src="item.imageUrl || 'http://tengxun-cos.gxhuizhao.com/system/college/20250819/17016596742784_1755612746764.jpeg'" mode="aspectFill" class="video-img"></image>
+				<image :src="item.imageUrl || 'https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/system/college/20250819/17016596742784_1755612746764.jpeg'" mode="aspectFill" class="video-img"></image>
 				<view class="play-icon pa">
 					<u-icon class="" name="play-right-fill" :size="$vw(18)" color="#ffffff"></u-icon>
 				</view>

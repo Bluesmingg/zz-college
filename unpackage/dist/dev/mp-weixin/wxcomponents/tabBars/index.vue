@@ -1,5 +1,5 @@
 <template>
-	<view class="xxxx">
+	<view class="xxxx" v-if="show">
 		<up-tabbar
 			:value="value"
 			:fixed="true"
@@ -37,7 +37,7 @@
 			</up-tabbar-item>
 			 <!-- @click="$onHandleSwPage('/pages/school/index')" -->
 			<up-tabbar-item class="xxxs" bulge imgUrl="https://cdn.gxhuizhao.com/20250805/mini-program-tabbar-yes_1754379671344.png" bulgeStyle="width:  48px; height: 48px; margin-top: -24px; border-radius: 48px; border: 2px solid #fff" text="学校" icon="play-right"></up-tabbar-item>
-			<up-tabbar-item text="招生动态" @click="$onHandleSwPage('/pages/admission/list')" >
+			<up-tabbar-item text="智能答疑" @click="$onHandleSwPage('/pages/QA/index')" >
 				<template #active-icon>
 					<image
 						class="u-page__item__slot-icon"
@@ -73,7 +73,8 @@
 	import { throttle, useDebounce } from '@/utils/common'
 	export default {
 		props: {
-			value: ''
+			value: '',
+			show: false
 		},
 		data() {
 			return {

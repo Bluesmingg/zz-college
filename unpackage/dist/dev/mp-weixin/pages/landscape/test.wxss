@@ -193,6 +193,12 @@ image {
 .flex60 {
   flex: 0 0 60%;
 }
+.flex55 {
+  flex: 0 0 55%;
+}
+.flex50 {
+  flex: 0 0 50%;
+}
 .flex70 {
   flex: 0 0 70%;
 }
@@ -204,6 +210,9 @@ image {
 }
 .flex20 {
   flex: 0 0 20%;
+}
+.flex25 {
+  flex: 0 0 25%;
 }
 .txt-color-ograng {
   color: #FF9933;
@@ -242,11 +251,21 @@ image {
 .column {
   flex: 1;
 }
+.column .rx {
+  margin-bottom: 3.2vw !important;
+}
 .column image {
   width: 100%;
-  margin-bottom: 3.2vw !important;
   border-radius: 8px;
 }
  .u-sticky {
   box-shadow: 0 3px 3px #f1f1f1;
+}
+.ress {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  background-color: #00000050;
+  padding: 3.2vw;
+  color: #ffffff;
 }

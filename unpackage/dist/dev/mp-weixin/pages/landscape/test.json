@@ -1,6 +1,7 @@
 {
   "navigationBarTitleText": "加载中",
   "usingComponents": {
+    "swiper-box": "../../wxcomponents/swiperBox/index",
     "u-tabs": "../../uni_modules/uview-plus/components/u-tabs/u-tabs",
     "u-sticky": "../../uni_modules/uview-plus/components/u-sticky/u-sticky"
   }

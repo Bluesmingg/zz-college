@@ -5,7 +5,7 @@
 		<view class="mlr24">
 			<view class="mt24 flex alc">
 				<view class="flex">
-					<img src="https://cdn.gxhuizhao.com/20250721/mini-program-default-header_1753092387625.png" class="header-img" />
+					<img src="https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-default-header_1753092387625.png" class="header-img" />
 				</view>
 				<view class="ml24">
 					<view class="fz20 fw">
@@ -21,20 +21,20 @@
 					<view class="mr12">
 						个人资料
 					</view>
-					<img class="user-tab-img" src="https://cdn.gxhuizhao.com/20250807/mini-program-mys_1754561580358.png" alt="" />
+					<img class="user-tab-img" src="https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250807/mini-program-mys_1754561580358.png" alt="" />
 				</view>
 				<view class="box-xs flex jc alc fz16 bgw flex1 br16 ptb12">
 					<view class="mr12">
 						我的消息
 					</view>
-					<img class="user-tab-img" src="https://cdn.gxhuizhao.com/20250807/mini-program-myx_1754561564953.png" alt="" />
+					<img class="user-tab-img" src="https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250807/mini-program-myx_1754561564953.png" alt="" />
 				</view>
 			</view>
 			
 			<view class="bgw br16 plr16 ptb12 mt24 user-menu">
 				<view class="list-items flex jsp alc ptb16" @click="$onHandleNtPage('/pages/contact/detail')">
 					<view class="flex">
-						<image class="list-icon" src="https://cdn.gxhuizhao.com/20250807/mini-program-phone_1754557506933.png" mode=""></image>
+						<image class="list-icon" src="https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250807/mini-program-phone_1754557506933.png" mode=""></image>
 						<view class="fz16 ml12">
 							联系招办
 						</view>
@@ -45,7 +45,7 @@
 				</view>
 				<view class="list-items flex jsp alc ptb16" @click="$onHandleNtPage('/pages/contact/index')">
 					<view class="flex">
-						<image class="list-icon" src="https://cdn.gxhuizhao.com/20250807/mini-program-position_1754557516276.png" mode=""></image>
+						<image class="list-icon" src="https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250807/mini-program-position_1754557516276.png" mode=""></image>
 						<view class="fz16 ml12">
 							校区位置
 						</view>
@@ -56,7 +56,7 @@
 				</view>
 				<view class="list-items flex jsp alc ptb16">
 					<view class="flex">
-						<image class="list-icon" src="https://cdn.gxhuizhao.com/20250807/mini-program-aixin_1754557488364.png" mode=""></image>
+						<image class="list-icon" src="https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250807/mini-program-aixin_1754557488364.png" mode=""></image>
 						<view class="fz16 ml12">
 							我的关注
 						</view>
@@ -68,7 +68,7 @@
 				<view class="list-items flex jsp alc ptb16">
 					<button open-type="share" class="button-share" plain="true" type="default">
 						<view class="flex">
-							<image class="list-icon" src="https://cdn.gxhuizhao.com/20250807/mini-program-share_1754557534101.png" mode=""></image>
+							<image class="list-icon" src="https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250807/mini-program-share_1754557534101.png" mode=""></image>
 							<view class="fz16 ml12">
 									分享给好友
 							</view>
@@ -80,7 +80,7 @@
 				</view>
 				<!-- <view class="list-items flex jsp alc ptb16" @click="goPage">
 					<view class="flex">
-						<image class="list-icon" src="https://cdn.gxhuizhao.com/20250807/mini-program-rs_1754557523834.png" mode=""></image>
+						<image class="list-icon" src="https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250807/mini-program-rs_1754557523834.png" mode=""></image>
 						<view class="fz16 ml12">
 							vr校园
 						</view>
@@ -119,7 +119,7 @@
 			return {
 			  title: '广西科技大学', // 分享标题
 			  path: '/pages/index/index', // 分享路径（必须是当前小程序内的页面）
-			  imageUrl: 'https://cdn.gxhuizhao.com/20250721/mini-program-banner_1753082773147.png', // 分享封面图（建议尺寸 5:4，300*240px）
+			  imageUrl: 'https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-banner_1753082773147.png', // 分享封面图（建议尺寸 5:4，300*240px）
 			  // desc: '这是分享的描述信息' // 可选，部分场景会显示
 			}
 		},

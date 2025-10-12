@@ -65,7 +65,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
   }, !$data.loadList && $data.data.length === 0 ? {
     f: common_vendor.p({
       mode: "list",
-      icon: "https://cdn.gxhuizhao.com/20250729/mini-program-list-empty_1753795049608.png",
+      icon: "https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250729/mini-program-list-empty_1753795049608.png",
       width: _ctx.$vw(100),
       height: _ctx.$vw(100)
     })

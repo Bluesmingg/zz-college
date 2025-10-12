@@ -1,52 +1,57 @@
 "use strict";
 const common_vendor = require("../../common/vendor.js");
 const utils_common = require("../../utils/common.js");
+const swiperBox = () => "../../wxcomponents/swiperBox/index.js";
 const tabbar = () => "../../wxcomponents/tabBars/index.js";
 const _sfc_main = {
   // 注册组件
   components: {
-    tabbar
+    tabbar,
+    swiperBox
   },
   data() {
     return {
+      showImage: false,
+      currentPre: 0,
       columns: [[], []],
+      imageListData: [],
       jsonData: {},
       title: "Hello",
       baseList: [
         {
           name: "photo",
           title: "学校概况",
-          img: "https://cdn.gxhuizhao.com/20250721/mini-program-menu-home_1753090428473.png",
+          img: "https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-menu-home_1753090428473.png",
           url: "/pages/school/info"
         },
         {
           name: "lock",
           title: "专业介绍",
-          img: "https://cdn.gxhuizhao.com/20250721/mini-program-menu-major_1753090434833.png",
+          img: "https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-menu-major_1753090434833.png",
           url: "/pages/majorsInfo/list"
         },
         {
           name: "star",
           title: "联系方式",
-          img: "https://cdn.gxhuizhao.com/20250721/mini-program-menu-contant_1753090399212.png",
+          img: "https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-menu-contant_1753090399212.png",
           url: "/pages/contact/detail"
         },
         {
           name: "photo",
           title: "招生动态",
-          img: "https://cdn.gxhuizhao.com/20250721/mini-program-menu-status_1753090444682.png",
+          img: "https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-menu-status_1753090444682.png",
           url: "/pages/admission/index"
         },
         {
           name: "lock",
           title: "招生计划",
-          img: "https://cdn.gxhuizhao.com/20250721/mini-program-menu-plan_1753090439552.png",
+          img: "https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-menu-plan_1753090439552.png",
           url: "/pages/plan/index"
         },
         {
           name: "star",
           title: "历年分数",
-          img: "https://cdn.gxhuizhao.com/20250721/mini-program-menu-history_1753090420896.png",
+          img: "https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-menu-history_1753090420896.png",
           url: "/pages/history/index"
         }
       ],
@@ -85,6 +90,14 @@ const _sfc_main = {
     }
   },
   methods: {
+    close() {
+      this.showImage = false;
+    },
+    openPreviewImage(url, index, data) {
+      this.imageListData = data;
+      this.currentPre = index;
+      this.showImage = true;
+    },
     groupArrayByTwoWithReduce(arr) {
       return arr.reduce((acc, item, index) => {
         const groupIndex = Math.floor(index / 2);
@@ -154,7 +167,7 @@ const _sfc_main = {
       common_vendor.index.navigateTo({
         url,
         fail: (err) => {
-          common_vendor.index.__f__("log", "at pages/index/index.vue:431", err);
+          common_vendor.index.__f__("log", "at pages/index/index.vue:450", err);
           common_vendor.index.switchTab({
             url
           });
@@ -173,7 +186,8 @@ if (!Array) {
   const _easycom_u_tabs2 = common_vendor.resolveComponent("u-tabs");
   const _easycom_u_empty2 = common_vendor.resolveComponent("u-empty");
   const _component_tabbar = common_vendor.resolveComponent("tabbar");
-  (_easycom_up_grid_item2 + _easycom_up_grid2 + _easycom_u_notice_bar2 + _easycom_u_icon2 + _easycom_u_tabs2 + _easycom_u_empty2 + _component_tabbar)();
+  const _component_swiperBox = common_vendor.resolveComponent("swiperBox");
+  (_easycom_up_grid_item2 + _easycom_up_grid2 + _easycom_u_notice_bar2 + _easycom_u_icon2 + _easycom_u_tabs2 + _easycom_u_empty2 + _component_tabbar + _component_swiperBox)();
 }
 const _easycom_up_grid_item = () => "../../uni_modules/uview-plus/components/u-grid-item/u-grid-item.js";
 const _easycom_up_grid = () => "../../uni_modules/uview-plus/components/u-grid/u-grid.js";
@@ -196,7 +210,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
   }, $data.jsonData.barnerList.length ? {
     e: common_vendor.f($data.jsonData.barnerList, (item, index, i0) => {
       return {
-        a: item.cdnUrl || "https://cdn.gxhuizhao.com/20250721/mini-program-banner_1753082773147.png",
+        a: item.cdnUrl || "https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-banner_1753082773147.png",
         b: common_vendor.o(($event) => $options.onImageLoaded($event, index), index),
         c: $data.imgHeights[index] + "px",
         d: index
@@ -362,8 +376,9 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
     L: common_vendor.f($data.jsonData.imageList, (itemChild, indexChild, i0) => {
       return {
         a: indexChild,
-        b: common_vendor.o(($event) => $options.previewImage(itemChild.imageUrl, _ctx.item.children), indexChild),
-        c: itemChild.imageUrl
+        b: common_vendor.o(($event) => $options.openPreviewImage(itemChild.imageUrl, indexChild, $data.jsonData.imageList), indexChild),
+        c: itemChild.imageUrl,
+        d: common_vendor.t(itemChild.title)
       };
     })
   } : {}, {
@@ -398,7 +413,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
         d: item.imageUrl
       } : {}, {
         e: index,
-        f: common_vendor.o(($event) => $options.handleToPage("/pages/article/index?" + item.param + "&redisKey=" + item.redisKey), index)
+        f: common_vendor.o(($event) => _ctx.$articleDetail(item), index)
       });
     }),
     Q: $data.articleList.length === 0
@@ -420,6 +435,13 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
   }) : {}, {
     W: common_vendor.p({
       value: 0
+    }),
+    X: common_vendor.o($options.close),
+    Y: common_vendor.p({
+      show: $data.showImage,
+      images: $data.imageListData,
+      field: "imageUrl",
+      current: $data.currentPre
     })
   });
 }

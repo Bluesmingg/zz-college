@@ -193,6 +193,12 @@ image {
 .flex60 {
   flex: 0 0 60%;
 }
+.flex55 {
+  flex: 0 0 55%;
+}
+.flex50 {
+  flex: 0 0 50%;
+}
 .flex70 {
   flex: 0 0 70%;
 }
@@ -204,6 +210,9 @@ image {
 }
 .flex20 {
   flex: 0 0 20%;
+}
+.flex25 {
+  flex: 0 0 25%;
 }
 .txt-color-ograng {
   color: #FF9933;
@@ -252,7 +261,7 @@ image {
   margin-bottom: 1.0666666667vw;
 }
 .bg-title {
-  background-image: url(http://tengxun-cos.gxhuizhao.com/20250812/mini-program-item-title_1754981488285.png);
+  background-image: url(https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250812/mini-program-item-title_1754981488285.png);
   background-size: 101% 100%;
   height: 13.8666666667vw;
   line-height: 13.8666666667vw;

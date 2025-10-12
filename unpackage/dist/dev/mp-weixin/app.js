@@ -27,6 +27,8 @@ if (!Math) {
   "./pages/video/index.js";
   "./pages/majorsInfo/listTabbar.js";
   "./pages/admission/list.js";
+  "./pages/QA/index.js";
+  "./pages/webview/index.js";
 }
 const _sfc_main = {
   onLaunch: async function() {
@@ -95,8 +97,38 @@ const formatRichTextImage = (html) => {
     }
     return `<img src="${src}" style="max-width: 100% !important; height: auto !important; display: block; margin: 0 auto;" />`;
   });
-  formattedHtml = formattedHtml.replace(/<p[^>]*>/gi, '<p style="margin: 0.5em 0;">');
   return formattedHtml;
+};
+const articleDetail = (item) => {
+  if (item.openMode == 1) {
+    common_vendor.index.navigateTo({
+      url: "/pages/article/index?" + item.param + "&redisKey=" + item.redisKey
+    });
+  } else if (item.openMode == 2) {
+    common_vendor.index.navigateTo({
+      url: `/pages/webview/index?src=${item.webLink}`
+    });
+  } else if (item.openMode == 3) {
+    common_vendor.index.showLoading({
+      title: "加载文件"
+    });
+    common_vendor.wx$1.downloadFile({
+      url: item.filePath,
+      success: function(res) {
+        common_vendor.index.hideLoading();
+        let filePath = res.tempFilePath;
+        common_vendor.wx$1.openDocument({
+          filePath,
+          showMenu: true,
+          success: function(res2) {
+            common_vendor.index.__f__("log", "at main.js:97", "打开文档成功");
+          }
+        });
+      },
+      fail: (err) => {
+      }
+    });
+  }
 };
 function createApp() {
   const app = common_vendor.createSSRApp(_sfc_main);
@@ -106,6 +138,7 @@ function createApp() {
   app.config.globalProperties.$onHandleNtPage = onHandleNtPage;
   app.config.globalProperties.$wxLogin = wxLogin;
   app.config.globalProperties.$formatRichTextImage = formatRichTextImage;
+  app.config.globalProperties.$articleDetail = articleDetail;
   return {
     app
   };

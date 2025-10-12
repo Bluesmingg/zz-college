@@ -136,7 +136,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
           }, itemChild.imageUrl ? {
             d: itemChild.imageUrl
           } : {}, {
-            e: common_vendor.o(($event) => _ctx.$onHandleNtPage("/pages/article/index?" + itemChild.param + "&redisKey=" + itemChild.redisKey), index)
+            e: common_vendor.o(($event) => _ctx.$articleDetail(itemChild), index)
           });
         }),
         b: index

@@ -17,7 +17,7 @@
 			      <!-- 图片容器：通过 @load 监听图片加载完成 -->
 			      <view class="img-wrap">
 			        <image 
-			          :src="item.cdnUrl || 'https://cdn.gxhuizhao.com/20250721/mini-program-banner_1753082773147.png'" 
+			          :src="item.cdnUrl || 'https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-banner_1753082773147.png'" 
 			          mode="heightFix"
 			          @load="onImageLoaded($event, index)"
 			          :style="{ height: imgHeights[index] + 'px' }"
@@ -25,7 +25,7 @@
 			      </view>
 			    </swiper-item>
 			  </swiper>
-				<image v-else class="banner" src="https://cdn.gxhuizhao.com/20250721/mini-program-banner_1753082773147.png" mode="heightFix" :style="{ height: imgHeights[index] + 'px' }"></image>
+				<image v-else class="banner" src="https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-banner_1753082773147.png" mode="heightFix" :style="{ height: imgHeights[index] + 'px' }"></image>
 		</view>
 		<view class="content" :style="{paddingBottom: $vw(96)}">
 			<view class="menu ptb12 mlr16 br16">
@@ -184,7 +184,12 @@
 					</view>
 					<scroll-view scroll-y="true" scroll-x="true" :show-scrollbar="false" class="scroll-view">
 						<view class="flex bsb img-box mlr12 mt24">
-							<image v-for="(itemChild, indexChild) in jsonData.imageList" :key="indexChild" @click.stop="previewImage(itemChild.imageUrl, jsonData.imageList)" class="img-list" :src="itemChild.imageUrl" mode="aspectFill"></image>
+							<view class="pr image-list-res" v-for="(itemChild, indexChild) in jsonData.imageList">
+								<image :key="indexChild" @click.stop="openPreviewImage(itemChild.imageUrl, indexChild, jsonData.imageList)" class="img-list" :src="itemChild.imageUrl" mode="aspectFill"></image>
+								<view class="pa txt-img fz12 bsb line-cs-clamp-1">
+									{{ itemChild.title }}
+								</view>
+							</view>
 						</view>
 					</scroll-view>
 				</view>
@@ -218,7 +223,7 @@
 					</view>
 				</view>
 				<view class="tabs-data mlr12 bgw br16 plr12" style="display: flow-root;">
-					<view class="p12 flex jsp item-list br16 mt12" v-for="(item, index) in articleList" :key="index" @click="handleToPage('/pages/article/index?'+item.param + '&redisKey=' + item.redisKey)">
+					<view class="p12 flex jsp item-list br16 mt12" v-for="(item, index) in articleList" :key="index" @click="$articleDetail(item)">
 						<view class="">
 							<view class="mr12 fz16 fw">
 								{{ item.title }}
@@ -247,56 +252,62 @@
 		</view>
 	</view>
 	<tabbar :value="0"/>
+	<swiperBox :show="showImage" :images="imageListData" field="imageUrl" @close="close" :current="currentPre" />
 </template>
 
 <script>
+	import swiperBox from '../../wxcomponents/swiperBox'
 	import tabbar from '../../wxcomponents/tabBars'
 	import { throttle, useDebounce } from '@/utils/common'
 	export default {
 		// 注册组件
 		components: {
-			tabbar
+			tabbar,
+			swiperBox
 		},
 		data() {
 			return {
+				showImage: false,
+				currentPre: 0,
 				columns: [[], []],
+				imageListData: [],
 				jsonData: {},
 				title: 'Hello',
 				baseList: [  
 					{  
 						name: 'photo',  
 						title: '学校概况',
-						img: 'https://cdn.gxhuizhao.com/20250721/mini-program-menu-home_1753090428473.png',
+						img: 'https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-menu-home_1753090428473.png',
 						url: '/pages/school/info'
 					},  
 					{  
 						name: 'lock',  
 						title: '专业介绍',
-						img: 'https://cdn.gxhuizhao.com/20250721/mini-program-menu-major_1753090434833.png',
+						img: 'https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-menu-major_1753090434833.png',
 						url: '/pages/majorsInfo/list'
 					},  
 					{  
 						name: 'star',  
 						title: '联系方式',
-						img: 'https://cdn.gxhuizhao.com/20250721/mini-program-menu-contant_1753090399212.png',
+						img: 'https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-menu-contant_1753090399212.png',
 						url: '/pages/contact/detail'
 					},
 					{  
 						name: 'photo',  
 						title: '招生动态',
-						img: 'https://cdn.gxhuizhao.com/20250721/mini-program-menu-status_1753090444682.png',
+						img: 'https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-menu-status_1753090444682.png',
 						url: '/pages/admission/index'
 					},  
 					{  
 						name: 'lock',  
 						title: '招生计划',
-						img: 'https://cdn.gxhuizhao.com/20250721/mini-program-menu-plan_1753090439552.png',
+						img: 'https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-menu-plan_1753090439552.png',
 						url: '/pages/plan/index'
 					},  
 					{  
 						name: 'star',  
 						title: '历年分数',
-						img: 'https://cdn.gxhuizhao.com/20250721/mini-program-menu-history_1753090420896.png',
+						img: 'https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-menu-history_1753090420896.png',
 						url: '/pages/history/index'
 					},  
 				],
@@ -340,6 +351,14 @@
 			}
 		},
 		methods: {
+			close() {
+				this.showImage = false
+			},
+			openPreviewImage(url, index, data) {
+				this.imageListData = data
+				this.currentPre = index
+				this.showImage = true
+			},
 			groupArrayByTwoWithReduce(arr) {
 			  return arr.reduce((acc, item, index) => {
 				// 计算当前元素应该属于哪个组
@@ -489,7 +508,7 @@
 		border: vw375(1) dashed #00618E;
 	}
 	.bg-title {
-		background-image: url(http://tengxun-cos.gxhuizhao.com/20250721/mini-program-item-header_1753090358193.png);
+		background-image: url(https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-item-header_1753090358193.png);
 		background-size: 101% 100%;
 		width: vw375(280);
 		height: vw375(46);
@@ -526,6 +545,13 @@
 		border-radius: vw375(8);
 		overflow: hidden;
 	}
+	.image-list-res {
+		width: vw375(160);
+		flex: 0 0 vw375(160);
+		height: vw375(90);
+		border-radius: vw375(8);
+		overflow: hidden;
+	}
 	.img-box {
 		// width: 100vw;
 		gap: vw375(12);
@@ -552,7 +578,7 @@
 	  display: none;
 	}
 	.page {
-		background: #F0F3F5 url(https://cdn.gxhuizhao.com/20250721/mini-program-home-bottom_1753082792974.png);
+		background: #F0F3F5 url(https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-home-bottom_1753082792974.png);
 		background-position: center bottom;
 		background-repeat: no-repeat;
 		background-size: contain;
@@ -609,5 +635,13 @@
 	}
 	.content-box {
 		height: vw(118);
+	}
+	.txt-img {
+		background-color: #00000070;
+		padding: vw(6) vw(12);
+		color: #ffffff;
+		width: 100%;
+		left: 0;
+		bottom: 0;
 	}
 </style>

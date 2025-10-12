@@ -193,6 +193,12 @@ image.data-v-1cf27b2a {
 .flex60.data-v-1cf27b2a {
   flex: 0 0 60%;
 }
+.flex55.data-v-1cf27b2a {
+  flex: 0 0 55%;
+}
+.flex50.data-v-1cf27b2a {
+  flex: 0 0 50%;
+}
 .flex70.data-v-1cf27b2a {
   flex: 0 0 70%;
 }
@@ -204,6 +210,9 @@ image.data-v-1cf27b2a {
 }
 .flex20.data-v-1cf27b2a {
   flex: 0 0 20%;
+}
+.flex25.data-v-1cf27b2a {
+  flex: 0 0 25%;
 }
 .txt-color-ograng.data-v-1cf27b2a {
   color: #FF9933;
@@ -273,7 +282,7 @@ image.data-v-1cf27b2a {
   border: 0.2666666667vw dashed #00618E;
 }
 .bg-title.data-v-1cf27b2a {
-  background-image: url(http://tengxun-cos.gxhuizhao.com/20250721/mini-program-item-header_1753090358193.png);
+  background-image: url(https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-item-header_1753090358193.png);
   background-size: 101% 100%;
   width: 74.6666666667vw;
   height: 12.2666666667vw;
@@ -310,6 +319,13 @@ image.data-v-1cf27b2a {
   border-radius: 2.1333333333vw;
   overflow: hidden;
 }
+.image-list-res.data-v-1cf27b2a {
+  width: 42.6666666667vw;
+  flex: 0 0 42.6666666667vw;
+  height: 24vw;
+  border-radius: 2.1333333333vw;
+  overflow: hidden;
+}
 .img-box.data-v-1cf27b2a {
   gap: 3.2vw;
 }
@@ -334,7 +350,7 @@ image.data-v-1cf27b2a {
   display: none;
 }
 .page.data-v-1cf27b2a {
-  background: #F0F3F5 url(https://cdn.gxhuizhao.com/20250721/mini-program-home-bottom_1753082792974.png);
+  background: #F0F3F5 url(https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-home-bottom_1753082792974.png);
   background-position: center bottom;
   background-repeat: no-repeat;
   background-size: contain;
@@ -390,4 +406,12 @@ image.data-v-1cf27b2a {
 }
 .content-box.data-v-1cf27b2a {
   height: 31.4666666667vw;
+}
+.txt-img.data-v-1cf27b2a {
+  background-color: #00000070;
+  padding: 1.6vw 3.2vw;
+  color: #ffffff;
+  width: 100%;
+  left: 0;
+  bottom: 0;
 }

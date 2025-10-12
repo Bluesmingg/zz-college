@@ -193,6 +193,12 @@ image {
 .flex60 {
   flex: 0 0 60%;
 }
+.flex55 {
+  flex: 0 0 55%;
+}
+.flex50 {
+  flex: 0 0 50%;
+}
 .flex70 {
   flex: 0 0 70%;
 }
@@ -204,6 +210,9 @@ image {
 }
 .flex20 {
   flex: 0 0 20%;
+}
+.flex25 {
+  flex: 0 0 25%;
 }
 .txt-color-ograng {
   color: #FF9933;

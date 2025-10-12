@@ -91,25 +91,25 @@
 			</view>
 			<view class="" style="min-height: 70vh">
 				<view class="tr flex fz14 lh34 bsb" v-for="(item, index) in dataList">
-					<view class="flex40 plr12 bsb tc">
+					<view class="flex40 plr12 bsb tc line-cs">
 						{{ item.major }}
 					</view>
-					<view class="flex15 txt-color-ograng tc">
+					<view class="flex15 txt-color-ograng tc line-cs">
 						{{ item.topScore || 0}}
 					</view>
-					<view class="flex15 txt-color-success tc">
+					<view class="flex15 txt-color-success tc line-cs">
 						{{ item.lowScore || 0}}
 					</view>
-					<view class="flex15 txt-color-blue tc">
+					<view class="flex15 txt-color-blue tc line-cs">
 						{{ item.avgScore || 0}}
 					</view>
-					<view class="flex20 txt-color-ograng tc">
+					<view class="flex15 txt-color-ograng tc line-cs">
 						{{ item.quota || 0}}
 					</view>
-					<view class="flex20 tc">
+					<view class="flex20 tc line-cs">
 						{{ item.controlScoreLow || 0}}
 					</view>
-					<view class="flex20 tc">
+					<view class="flex25 tc line-cs">
 						{{ item.controlScoreTop || 0}}
 					</view>
 				</view>
@@ -251,8 +251,15 @@
 			async getData() {
 				try {					
 					const res = await this.$http.post('/app-api/cms/hisscore/list', this.params)
+					console.log('---',res)
+					if (res.length == 0 && this.params.yearPlan == new Date().getFullYear()) {
+						this.onHandleYearSelect(this.getYear()[1], 'yearPlan')
+						this.getData()
+						return
+					}
 					if (res) {
 						this.dataList = res
+						
 					}
 				} catch (err) {
 					console.log(`函数error:`, err)
@@ -314,10 +321,13 @@
 		
 	}
 	.tr {
-		border-bottom: vw(1) dashed #00618E35;
+		// border-bottom: vw(1) dashed #00618E35;
 	}
 	.tr view:not(:last-child) {
 		border-right: vw(1) dashed #00618E45;
+	}
+	.line-cs {
+		border-bottom: vw(1) dashed #00618E45;
 	}
 	.city-list {
 		padding-left: vw(24);

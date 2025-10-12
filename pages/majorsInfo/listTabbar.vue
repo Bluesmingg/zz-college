@@ -15,7 +15,7 @@
 						{{ item. title }}
 					</view>
 					<view class="content-box bgw p12">
-						<view class="flex jsp content-box-list" v-for="(itemChild, indexChild) in item.children" :key="index" @click="$onHandleNtPage('/pages/majorsInfo/index')">
+						<view class="flex jsp content-box-list" v-for="(itemChild, indexChild) in item.children" :key="index" @click="$onHandleNtPage('/pages/majorsInfo/index?' + itemChild.param)">
 							<view class="fz14 text-color">
 								{{ itemChild.title }}
 							</view>
@@ -79,7 +79,7 @@
 		margin-bottom: vw(4);
 	}
 	.bg-title {
-		background-image: url(http://tengxun-cos.gxhuizhao.com/20250812/mini-program-item-title_1754981488285.png);
+		background-image: url(https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250812/mini-program-item-title_1754981488285.png);
 		background-size: 101% 100%;
 		height: vw375(52);
 		line-height: vw375(52);

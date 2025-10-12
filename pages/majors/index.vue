@@ -14,7 +14,7 @@
 		<!-- 右上角背景图 -->
 		<view class="bg-logo"></view>
 		<view class="mt24">
-			<img class="logo-img" :src="data.imageUrl || 'https://cdn.gxhuizhao.com/20250721/mini-program-kd-logo_1753082811416.png'" mode="" />
+			<img class="logo-img" :src="data.imageUrl || 'https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-kd-logo_1753082811416.png'" mode="" />
 		</view>
 		<view class="fz20 fw mt12">
 			{{ data.title }}

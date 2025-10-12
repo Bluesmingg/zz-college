@@ -23,7 +23,9 @@
     "pages/majors/indexDetail",
     "pages/video/index",
     "pages/majorsInfo/listTabbar",
-    "pages/admission/list"
+    "pages/admission/list",
+    "pages/QA/index",
+    "pages/webview/index"
   ],
   "window": {
     "navigationBarTextStyle": "black",
@@ -32,7 +34,6 @@
     "backgroundColor": "#F8F8F8"
   },
   "tabBar": {
-    "custom": true,
     "color": "#333333",
     "selectedColor": "#00618E",
     "borderStyle": "black",
@@ -51,16 +52,10 @@
         "text": "学院专业"
       },
       {
-        "pagePath": "pages/school/index",
-        "iconPath": "/static/image/major.png",
-        "selectedIconPath": "/static/image/major-select.png",
-        "text": "学校"
-      },
-      {
-        "pagePath": "pages/admission/list",
+        "pagePath": "pages/QA/index",
         "iconPath": "/static/image/status.png",
         "selectedIconPath": "/static/image/status-select.png",
-        "text": "招生状态"
+        "text": "智能答疑"
       },
       {
         "pagePath": "pages/mine/index",

@@ -5,22 +5,29 @@
 	</u-sticky>
   <view class="waterfall-container">
     <view class="column" v-for="(col, index) in columns" :key="index">
-      <image 
-		style="background-color: #f1f1f1;"
-        v-for="(item, i) in col"
-        :key="i"
-        :src="item.imageUrl" 
-        mode="widthFix"
-        @click="previewImage(item.imageUrl)"
-      />
+      <view class="rx" v-for="(item, i) in col">
+      	<image
+			style="background-color: #f1f1f1;"
+      	  :key="i"
+      	  :src="item.imageUrl" 
+      	  mode="widthFix"
+      	  @click="previewImage(item.imageUrl, item.previewIndex)"
+      	/>
+      	<text>{{item.title}}</text>
+      </view>
     </view>
+	<swiperBox :show="showImage" :images="imageList" field="imageUrl" @close="close" :current="currentPre" />
   </view>
 </template>
 
 <script>
+import swiperBox from '../../wxcomponents/swiperBox'
 export default {
+	components: { swiperBox },
   data() {
     return {
+		showImage: false,
+	  currentPre: 0,
       columns: [[], []], // 两列瀑布流
 	  tabList: [],
       imageList: [
@@ -42,6 +49,9 @@ export default {
     // this.distributeImages();
   },
   methods: {
+	  close() {
+		  this.showImage = false
+	  },
 	tabChange(e) {
 		const { children } = e
 		this.imageList = children
@@ -67,12 +77,16 @@ export default {
     distributeImages() {
       this.imageList.forEach((img, index) => {
         // 简单按奇偶分配
-		// img.previewIndex = index
+		img.previewIndex = index
         const colIndex = index % 2;
+		
         this.columns[colIndex].push(img);
       });
     },
-    previewImage(url) {
+    previewImage(url, index) {
+		this.currentPre = index
+		this.showImage = true
+		return
       uni.previewImage({
         urls: this.imageList.map(item => item.imageUrl),
         current: url
@@ -91,12 +105,23 @@ export default {
 .column {
   flex: 1;
 }
+.column .rx {
+	margin-bottom: vw(12)!important;
+}
 .column image {
   width: 100%;
-  margin-bottom: vw(12)!important;
+  
   border-radius: 8px;
 }
 ::v-deep  .u-sticky {
 	box-shadow: 0 3px 3px #f1f1f1;
+}
+.ress {
+	position: fixed;
+	left: 0;
+	bottom: 0;
+	background-color: #00000050;
+	padding: vw(12);
+	color: #ffffff;
 }
 </style>

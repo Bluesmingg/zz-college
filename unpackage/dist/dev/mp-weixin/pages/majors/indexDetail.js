@@ -61,7 +61,7 @@ if (!Math) {
 }
 function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
   return common_vendor.e({
-    a: $data.data.imageUrl || "https://cdn.gxhuizhao.com/20250721/mini-program-kd-logo_1753082811416.png",
+    a: $data.data.imageUrl || "https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-kd-logo_1753082811416.png",
     b: common_vendor.t($data.data.title),
     c: $data.data.en
   }, $data.data.en ? {

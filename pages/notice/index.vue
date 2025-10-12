@@ -2,7 +2,7 @@
 	<view class="page bsb flex jc ovh">
 		<view class="box-txt mt16 mb24 flex flex-colume">
 			<view class="logo tc">
-				<image class="school-logo" src="https://cdn.gxhuizhao.com/20250722/mini-program-home-logo-kj_1753172858482.png" mode="widthFix"></image>
+				<image class="school-logo" src="https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250722/mini-program-home-logo-kj_1753172858482.png" mode="widthFix"></image>
 			</view>
 			<view class="content-box fz14 flex flex-colume flex1 jsp">
 				<view class="">
@@ -65,7 +65,7 @@
 	min-height: 100vh;
 	background: #00618E;
 	.box-txt {
-		background-image: url('https://cdn.gxhuizhao.com/20250723/mini-program-by_1753277785870.png');
+		background-image: url('https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250723/mini-program-by_1753277785870.png');
 		background-position: center;
 		background-size: contain;
 		width: vw(351);

@@ -68,9 +68,41 @@ const formatRichTextImage = (html) => {
   })
   
   // 3. 处理其他可能影响显示的标签样式
-  formattedHtml = formattedHtml.replace(/<p[^>]*>/gi, '<p style="margin: 0.5em 0;">')
+  // formattedHtml = formattedHtml.replace(/<p[^>]*>/gi, '<p style="margin: 0.5em 0;">')
   
   return formattedHtml
+}
+const articleDetail = (item) => {
+	if (item.openMode == 1) {
+		uni.navigateTo({
+			url: '/pages/article/index?'+item.param + '&redisKey=' + item.redisKey
+		})
+	} else if (item.openMode == 2) {
+		uni.navigateTo({
+			url: `/pages/webview/index?src=${item.webLink}`
+		})
+	} else if (item.openMode == 3) {
+		uni.showLoading({
+			title: '加载文件'
+		})
+		wx.downloadFile({
+		  url: item.filePath,
+		  success: function (res) {
+			  uni.hideLoading()
+		    let filePath = res.tempFilePath;
+		    wx.openDocument({
+		      filePath: filePath,
+		      showMenu: true,
+		      success: function (res) {
+		        console.log('打开文档成功');
+		      }
+		    });
+		  },
+		  fail: (err) => {
+		    // 处理下载失败的情况
+		  }
+		})
+	}
 }
 export function createApp() {
   const app = createSSRApp(App)
@@ -80,6 +112,7 @@ export function createApp() {
   app.config.globalProperties.$onHandleNtPage = onHandleNtPage
   app.config.globalProperties.$wxLogin = wxLogin
   app.config.globalProperties.$formatRichTextImage = formatRichTextImage
+  app.config.globalProperties.$articleDetail = articleDetail
   return {
     app
   }

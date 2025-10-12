@@ -2,6 +2,7 @@
   "navigationBarTitleText": "首页",
   "navigationStyle": "custom",
   "usingComponents": {
+    "swiper-box": "../../wxcomponents/swiperBox/index",
     "tabbar": "../../wxcomponents/tabBars/index",
     "up-grid-item": "../../uni_modules/uview-plus/components/u-grid-item/u-grid-item",
     "up-grid": "../../uni_modules/uview-plus/components/u-grid/u-grid",

@@ -12,7 +12,7 @@
 			</u-navbar>
 		</u-sticky>
 		<view class="tc mt16">
-			<image mode="widthFix" class="school-logo" src="https://cdn.gxhuizhao.com/20250813/mini-program-kj-w-logo_1755055447063.png"></image>
+			<image mode="widthFix" class="school-logo" src="https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250813/mini-program-kj-w-logo_1755055447063.png"></image>
 		</view>
 		<view class="p16">
 			<u-empty

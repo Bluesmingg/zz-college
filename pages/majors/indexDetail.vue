@@ -1,6 +1,6 @@
 <template>
 	<view class="content-page bsb p16" :style="{paddingTop: headerHeight + 'px'}">
-		<image class="logo-img" :src="data.imageUrl || 'https://cdn.gxhuizhao.com/20250721/mini-program-kd-logo_1753082811416.png'" mode="aspectFill" />
+		<image class="logo-img" :src="data.imageUrl || 'https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-kd-logo_1753082811416.png'" mode="aspectFill" />
 		<view class="fz20 fw mt12">
 			{{ data.title }}
 		</view>

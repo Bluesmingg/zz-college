@@ -16,7 +16,7 @@
 		<scroll-view class="scroll-view-box bsb" scroll-y="true" scrollbar-style="none">
 			<view class="listx" v-if="!isSearch">
 				<!-- logo -->
-				<image src="https://cdn.gxhuizhao.com/20250722/mini-program-home-logo-r-kj_1753172844564.png" class="show-logo-44 br100" mode="widthFix"></image>
+				<image src="https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250722/mini-program-home-logo-r-kj_1753172844564.png" class="show-logo-44 br100" mode="widthFix"></image>
 				<view class="mt24 fz20 fw">
 					你好，想了解什么问题？
 				</view>
@@ -32,7 +32,7 @@
 				<view class="flex jc alc" style="height: 80vh;" v-if="!loadList && data.length === 0">
 					<up-empty
 						mode="list"
-						icon="https://cdn.gxhuizhao.com/20250729/mini-program-list-empty_1753795049608.png"
+						icon="https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250729/mini-program-list-empty_1753795049608.png"
 						:width="$vw(100)"
 						:height="$vw(100)"
 					>

@@ -78,13 +78,13 @@ const _sfc_main = {
   },
   methods: {
     initSearch() {
-      common_vendor.index.__f__("log", "at pages/history/index.vue:194", "马列隔壁");
+      common_vendor.index.__f__("log", "at pages/history/index.vue:200", "马列隔壁");
       let defaultData = {
         area: "广西壮族自治区",
         yearPlan: (/* @__PURE__ */ new Date()).getFullYear()
       }, listIndex = 0;
       Object.keys(defaultData).forEach((item, index) => {
-        common_vendor.index.__f__("log", "at pages/history/index.vue:200", item);
+        common_vendor.index.__f__("log", "at pages/history/index.vue:206", item);
         listIndex = this.list.findIndex((map) => map.value == item);
         this.current = listIndex;
         this.onHandleYearSelect(defaultData[item], item);
@@ -123,11 +123,17 @@ const _sfc_main = {
     async getData() {
       try {
         const res = await this.$http.post("/app-api/cms/hisscore/list", this.params);
+        common_vendor.index.__f__("log", "at pages/history/index.vue:254", "---", res);
+        if (res.length == 0 && this.params.yearPlan == (/* @__PURE__ */ new Date()).getFullYear()) {
+          this.onHandleYearSelect(this.getYear()[1], "yearPlan");
+          this.getData();
+          return;
+        }
         if (res) {
           this.dataList = res;
         }
       } catch (err) {
-        common_vendor.index.__f__("log", "at pages/history/index.vue:252", `函数error:`, err);
+        common_vendor.index.__f__("log", "at pages/history/index.vue:265", `函数error:`, err);
       }
     }
   }
@@ -231,8 +237,9 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
         b: common_vendor.t(item.topScore || 0),
         c: common_vendor.t(item.lowScore || 0),
         d: common_vendor.t(item.avgScore || 0),
-        e: common_vendor.t(item.controlScoreLow || 0),
-        f: common_vendor.t(item.controlScoreTop || 0)
+        e: common_vendor.t(item.quota || 0),
+        f: common_vendor.t(item.controlScoreLow || 0),
+        g: common_vendor.t(item.controlScoreTop || 0)
       };
     })
   });

@@ -85,25 +85,25 @@
 			分专业计划情况
 		</view>
 		<view class="tr th br-b flex fz14 tc lh34 bsb fw">
-			<view class="flex60">
+			<view class="flex55">
 				专业
 			</view>
 			<view class="flex20">
 				计划数
 			</view>
-			<view class="flex20">
+			<view class="flex25">
 				学费
 			</view>
 		</view>
 		<view class="">
 			<view class="tr flex fz14 lh34 bsb" v-for="(item, index) in dataList">
-				<view class="flex60 plr12 bsb tc">
+				<view class="flex55 plr12 bsb tc">
 					{{ item.major }}
 				</view>
 				<view class="flex20 tc">
 					{{ item.quota || 0 }}
 				</view>
-				<view class="flex20 tc">
+				<view class="flex25 tc">
 					{{ item.tuition || 0 }}
 				</view>
 			</view>

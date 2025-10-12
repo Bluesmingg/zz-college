@@ -23,7 +23,7 @@ const _sfc_main = {
       // 分享标题
       path: "/pages/index/index",
       // 分享路径（必须是当前小程序内的页面）
-      imageUrl: "https://cdn.gxhuizhao.com/20250721/mini-program-banner_1753082773147.png"
+      imageUrl: "https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-banner_1753082773147.png"
       // 分享封面图（建议尺寸 5:4，300*240px）
       // desc: '这是分享的描述信息' // 可选，部分场景会显示
     };

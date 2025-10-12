@@ -217,6 +217,12 @@ image.data-v-b37acf1c {
 .flex60.data-v-b37acf1c {
   flex: 0 0 60%;
 }
+.flex55.data-v-b37acf1c {
+  flex: 0 0 55%;
+}
+.flex50.data-v-b37acf1c {
+  flex: 0 0 50%;
+}
 .flex70.data-v-b37acf1c {
   flex: 0 0 70%;
 }
@@ -228,6 +234,9 @@ image.data-v-b37acf1c {
 }
 .flex20.data-v-b37acf1c {
   flex: 0 0 20%;
+}
+.flex25.data-v-b37acf1c {
+  flex: 0 0 25%;
 }
 .txt-color-ograng.data-v-b37acf1c {
   color: #FF9933;
@@ -279,11 +288,11 @@ page.data-v-b37acf1c {
 .tr view.data-v-b37acf1c {
   box-sizing: border-box;
 }
-.tr.data-v-b37acf1c {
-  border-bottom: 0.2666666667vw dashed #00618E35;
-}
 .tr view.data-v-b37acf1c:not(:last-child) {
   border-right: 0.2666666667vw dashed #00618E45;
+}
+.line-cs.data-v-b37acf1c {
+  border-bottom: 0.2666666667vw dashed #00618E45;
 }
 .city-list.data-v-b37acf1c {
   padding-left: 6.4vw;

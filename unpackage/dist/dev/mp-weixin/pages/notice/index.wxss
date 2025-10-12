@@ -193,6 +193,12 @@ image.data-v-a41149ed {
 .flex60.data-v-a41149ed {
   flex: 0 0 60%;
 }
+.flex55.data-v-a41149ed {
+  flex: 0 0 55%;
+}
+.flex50.data-v-a41149ed {
+  flex: 0 0 50%;
+}
 .flex70.data-v-a41149ed {
   flex: 0 0 70%;
 }
@@ -204,6 +210,9 @@ image.data-v-a41149ed {
 }
 .flex20.data-v-a41149ed {
   flex: 0 0 20%;
+}
+.flex25.data-v-a41149ed {
+  flex: 0 0 25%;
 }
 .txt-color-ograng.data-v-a41149ed {
   color: #FF9933;
@@ -239,7 +248,7 @@ image.data-v-a41149ed {
   background: #00618E;
 }
 .page .box-txt.data-v-a41149ed {
-  background-image: url("https://cdn.gxhuizhao.com/20250723/mini-program-by_1753277785870.png");
+  background-image: url("https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250723/mini-program-by_1753277785870.png");
   background-position: center;
   background-size: contain;
   width: 93.6vw;

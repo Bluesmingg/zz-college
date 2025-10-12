@@ -12,7 +12,7 @@
 		</u-sticky>
 		<view class="plr12" style="padding-bottom: 12px;">
 			<view class="" v-for="(item, index) in dataList">
-				<view class="p12 flex jsp item-list br16 mt12 bgw" v-for="(itemChild, indexChild) in item" :key="index" @click="$onHandleNtPage('/pages/article/index?'+itemChild.param + '&redisKey=' + itemChild.redisKey)">
+				<view class="p12 flex jsp item-list br16 mt12 bgw" v-for="(itemChild, indexChild) in item" :key="index" @click="$articleDetail(itemChild)">
 					<view class="">
 						<view class="mr12 fz16 fw">
 							{{ itemChild.title }}

@@ -217,6 +217,12 @@ image.data-v-d8d50c43 {
 .flex60.data-v-d8d50c43 {
   flex: 0 0 60%;
 }
+.flex55.data-v-d8d50c43 {
+  flex: 0 0 55%;
+}
+.flex50.data-v-d8d50c43 {
+  flex: 0 0 50%;
+}
 .flex70.data-v-d8d50c43 {
   flex: 0 0 70%;
 }
@@ -228,6 +234,9 @@ image.data-v-d8d50c43 {
 }
 .flex20.data-v-d8d50c43 {
   flex: 0 0 20%;
+}
+.flex25.data-v-d8d50c43 {
+  flex: 0 0 25%;
 }
 .txt-color-ograng.data-v-d8d50c43 {
   color: #FF9933;

@@ -7093,9 +7093,9 @@ function isConsoleWritable() {
   return isWritable;
 }
 function initRuntimeSocketService() {
-  const hosts = "192.168.1.8,127.0.0.1";
-  const port = "8091";
-  const id = "mp-weixin_FxXeIf";
+  const hosts = "192.168.1.9,127.0.0.1";
+  const port = "8090";
+  const id = "mp-weixin_v02zf7";
   const lazy = typeof swan !== "undefined";
   let restoreError = lazy ? () => {
   } : initOnError();
@@ -8056,4 +8056,5 @@ exports.s = s;
 exports.sr = sr;
 exports.t = t;
 exports.useCssVars = useCssVars;
+exports.wx$1 = wx$1;
 //# sourceMappingURL=../../.sourcemap/mp-weixin/common/vendor.js.map

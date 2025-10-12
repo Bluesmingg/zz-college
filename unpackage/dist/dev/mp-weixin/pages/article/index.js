@@ -1,6 +1,6 @@
 "use strict";
-const utils_common = require("../../utils/common.js");
 const common_vendor = require("../../common/vendor.js");
+const utils_common = require("../../utils/common.js");
 const _sfc_main = {
   data() {
     return {
@@ -25,6 +25,23 @@ const _sfc_main = {
       const rlt = await this.$http.post("/app-api/cms/ducoment/get_json_url", params);
       if (rlt) {
         const res = await this.$http.get(rlt, {});
+        if (res.openMode === 3) {
+          common_vendor.wx$1.downloadFile({
+            url: res.filePath,
+            success: function(res2) {
+              let filePath = res2.tempFilePath;
+              common_vendor.wx$1.openDocument({
+                filePath,
+                showMenu: true,
+                success: function(res3) {
+                  common_vendor.index.__f__("log", "at pages/article/index.vue:51", "打开文档成功");
+                }
+              });
+            },
+            fail: (err) => {
+            }
+          });
+        }
         this.data = res;
       }
     },

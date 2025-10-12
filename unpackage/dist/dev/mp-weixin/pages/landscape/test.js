@@ -1,8 +1,12 @@
 "use strict";
 const common_vendor = require("../../common/vendor.js");
+const swiperBox = () => "../../wxcomponents/swiperBox/index.js";
 const _sfc_main = {
+  components: { swiperBox },
   data() {
     return {
+      showImage: false,
+      currentPre: 0,
       columns: [[], []],
       // 两列瀑布流
       tabList: [],
@@ -21,6 +25,9 @@ const _sfc_main = {
   mounted() {
   },
   methods: {
+    close() {
+      this.showImage = false;
+    },
     tabChange(e) {
       const { children } = e;
       this.imageList = children;
@@ -44,22 +51,23 @@ const _sfc_main = {
     },
     distributeImages() {
       this.imageList.forEach((img, index) => {
+        img.previewIndex = index;
         const colIndex = index % 2;
         this.columns[colIndex].push(img);
       });
     },
-    previewImage(url) {
-      common_vendor.index.previewImage({
-        urls: this.imageList.map((item) => item.imageUrl),
-        current: url
-      });
+    previewImage(url, index) {
+      this.currentPre = index;
+      this.showImage = true;
+      return;
     }
   }
 };
 if (!Array) {
   const _easycom_u_tabs2 = common_vendor.resolveComponent("u-tabs");
   const _easycom_u_sticky2 = common_vendor.resolveComponent("u-sticky");
-  (_easycom_u_tabs2 + _easycom_u_sticky2)();
+  const _component_swiperBox = common_vendor.resolveComponent("swiperBox");
+  (_easycom_u_tabs2 + _easycom_u_sticky2 + _component_swiperBox)();
 }
 const _easycom_u_tabs = () => "../../uni_modules/uview-plus/components/u-tabs/u-tabs.js";
 const _easycom_u_sticky = () => "../../uni_modules/uview-plus/components/u-sticky/u-sticky.js";
@@ -84,11 +92,19 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
           return {
             a: i,
             b: item.imageUrl,
-            c: common_vendor.o(($event) => $options.previewImage(item.imageUrl), i)
+            c: common_vendor.o(($event) => $options.previewImage(item.imageUrl, item.previewIndex), i),
+            d: common_vendor.t(item.title)
           };
         }),
         b: index
       };
+    }),
+    e: common_vendor.o($options.close),
+    f: common_vendor.p({
+      show: $data.showImage,
+      images: $data.imageList,
+      field: "imageUrl",
+      current: $data.currentPre
     })
   };
 }

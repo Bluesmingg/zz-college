@@ -10,11 +10,18 @@
     "miniprogram": {
       "list": [
         {
-          "name": "pages/landscape/test",
-          "pathName": "pages/landscape/test",
+          "name": "pages/majorsInfo/list",
+          "pathName": "pages/majorsInfo/list",
           "query": "",
           "scene": null,
           "launchMode": "default"
+        },
+        {
+          "name": "pages/landscape/test",
+          "pathName": "pages/landscape/test",
+          "query": "",
+          "launchMode": "default",
+          "scene": null
         },
         {
           "name": "",

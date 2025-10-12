@@ -46,11 +46,11 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
         c: common_vendor.f(item.children, (itemChild, indexChild, i1) => {
           return {
             a: common_vendor.t(itemChild.title),
-            b: "0d114c03-0-" + i0 + "-" + i1
+            b: "0d114c03-0-" + i0 + "-" + i1,
+            c: common_vendor.o(($event) => _ctx.$onHandleNtPage("/pages/majorsInfo/index?" + itemChild.param), index)
           };
         }),
-        d: index,
-        e: common_vendor.o(($event) => _ctx.$onHandleNtPage("/pages/majorsInfo/index"), index)
+        d: index
       };
     }),
     b: common_vendor.p({

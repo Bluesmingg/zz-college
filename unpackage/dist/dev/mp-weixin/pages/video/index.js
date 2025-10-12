@@ -63,7 +63,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
       return common_vendor.e({
         a: !item.isPlay
       }, !item.isPlay ? {
-        b: item.imageUrl || "http://tengxun-cos.gxhuizhao.com/system/college/20250819/17016596742784_1755612746764.jpeg",
+        b: item.imageUrl || "https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/system/college/20250819/17016596742784_1755612746764.jpeg",
         c: "2147895e-0-" + i0,
         d: common_vendor.p({
           name: "play-right-fill",

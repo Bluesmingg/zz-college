@@ -39,6 +39,24 @@
 				const rlt = await this.$http.post('/app-api/cms/ducoment/get_json_url', params)
 				if (rlt) {
 					const res = await this.$http.get(rlt, {})
+					if (res.openMode === 3) {
+						wx.downloadFile({
+						  url: res.filePath,
+						  success: function (res) {
+						    let filePath = res.tempFilePath;
+						    wx.openDocument({
+						      filePath: filePath,
+						      showMenu: true,
+						      success: function (res) {
+						        console.log('打开文档成功');
+						      }
+						    });
+						  },
+						  fail: (err) => {
+						    // 处理下载失败的情况
+						  }
+						})
+					}
 					this.data = res
 				}
 			},

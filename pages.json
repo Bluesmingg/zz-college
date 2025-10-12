@@ -172,6 +172,20 @@
 			{
 				"navigationBarTitleText" : "加载中"
 			}
+		},
+		{
+			"path" : "pages/QA/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "智能答疑"
+			}
+		},
+		{
+			"path" : "pages/webview/index",
+			"style" : 
+			{
+				"navigationBarTitleText" : "加载中"
+			}
 		}
 	],
 	"globalStyle": {
@@ -182,7 +196,7 @@
 	},
 	"uniIdRouter": {},
 	"tabBar": {
-		"custom": true,  // 关键配置：启用自定义 tabBar
+		// "custom": true,  // 关键配置：启用自定义 tabBar
 		"color": "#333333",
 		"selectedColor": "#00618E",
 		"borderStyle": "black",
@@ -197,16 +211,18 @@
 			"iconPath": "/static/image/major.png",
 			"selectedIconPath": "/static/image/major-select.png",
 			"text": "学院专业"
-		}, {
-			"pagePath": "pages/school/index",
-			"iconPath": "/static/image/major.png",
-			"selectedIconPath": "/static/image/major-select.png",
-			"text": "学校"
-		}, {
-			"pagePath": "pages/admission/list",
+		}, 
+		// {
+		// 	"pagePath": "pages/school/index",
+		// 	"iconPath": "/static/image/res.png",
+		// 	"selectedIconPath": "/static/image/res.png",
+		// 	"text": ""
+		// }, 
+		{
+			"pagePath": "pages/QA/index",
 			"iconPath": "/static/image/status.png",
 			"selectedIconPath": "/static/image/status-select.png",
-			"text": "招生状态"
+			"text": "智能答疑"
 		}, {
 			"pagePath": "pages/mine/index",
 			"iconPath": "/static/image/mine.png",

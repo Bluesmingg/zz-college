@@ -81,13 +81,16 @@ const _sfc_main = {
     this.getEleHeight(".u-sticky-doc", "tabHeight");
   },
   methods: {
+    countData(data, field) {
+      return data.reduce((sum, item) => sum + item[field], 0);
+    },
     initSearch() {
       let defaultData = {
         area: "广西壮族自治区",
         yearPlan: (/* @__PURE__ */ new Date()).getFullYear()
       }, listIndex = 0;
       Object.keys(defaultData).forEach((item, index) => {
-        common_vendor.index.__f__("log", "at pages/plan/index.vue:195", item);
+        common_vendor.index.__f__("log", "at pages/plan/index.vue:206", item);
         listIndex = this.list.findIndex((map) => map.value == item);
         this.current = listIndex;
         this.onHandleYearSelect(defaultData[item], item);
@@ -124,9 +127,9 @@ const _sfc_main = {
       }).exec();
     },
     async getData() {
-      common_vendor.index.__f__("log", "at pages/plan/index.vue:240", "响应前", this.params);
+      common_vendor.index.__f__("log", "at pages/plan/index.vue:251", "响应前", this.params);
       const res = await this.$http.post("/app-api/cms/admission-plan/list", this.params);
-      common_vendor.index.__f__("log", "at pages/plan/index.vue:242", "响应后", this.params);
+      common_vendor.index.__f__("log", "at pages/plan/index.vue:253", "响应后", this.params);
       this.dataList = res || [];
     },
     async getAreaTree() {
@@ -228,11 +231,13 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
       topDistance: $data.tabHeight,
       zIndex: 9999
     }),
-    s: common_vendor.f($data.dataList, (item, index, i0) => {
+    s: common_vendor.t($data.dataList.length),
+    t: common_vendor.t($options.countData($data.dataList, "quota")),
+    v: common_vendor.f($data.dataList, (item, index, i0) => {
       return {
         a: common_vendor.t(item.major),
-        b: common_vendor.t(item.quota || 100),
-        c: common_vendor.t(item.tuition || 1e4)
+        b: common_vendor.t(item.quota || 0),
+        c: common_vendor.t(item.tuition || 0)
       };
     })
   });

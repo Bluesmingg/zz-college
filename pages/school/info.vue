@@ -1,6 +1,6 @@
 <template>
 	<view class="page p16">
-		<!-- <image mode="widthFix" class="school-logo" src="https://cdn.gxhuizhao.com/20250722/mini-program-home-logo-kj_1753172858482.png" alt="" /> -->
+		<!-- <image mode="widthFix" class="school-logo" src="https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250722/mini-program-home-logo-kj_1753172858482.png" alt="" /> -->
 		<view class="" v-html="$formatRichTextImage(detail)"></view>
 	</view>
 </template>
