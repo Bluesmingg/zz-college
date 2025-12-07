@@ -82,6 +82,12 @@
 			  const regex = new RegExp(this.searchTxt, 'gi'); // 'g' 全局匹配, 'i' 不区分大小写
 			  return text.replace(regex, match => `<span style="color: #E19559; font-weight: bold">${match}</span>`); // 使用 span 标签包裹匹配项并设置背景色为黄色
 			}
+		},
+		// 自定义分享内容
+		onShareAppMessage(res) {
+		},
+		// 若需要支持分享到朋友圈（微信小程序 2.11.3+）
+		onShareTimeline() {
 		}
 	}
 </script>

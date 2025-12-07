@@ -36,7 +36,7 @@
 				<view class="" v-html="$formatRichTextImage(data.content)"></view>
 			</view>
 			<view v-if="currentIndex === 1" class="">
-				<view class="yx-list p12" v-for="(item, index) in data.children" :key="index" :class="[index>0?'mt12':'']" @click="handleToPage('/pages/majorsInfo/index?id='+'x')">
+				<view class="yx-list p12" v-for="(item, index) in data.children" :key="index" :class="[index>0?'mt12':'']" @click="handleToPage('/pages/majorsInfo/index?' + item.param)">
 					<view class="flex jsp">
 						<view class="">
 							{{ item.title }}
@@ -108,6 +108,12 @@
 					}
 				})
 			}
+		},
+		// 自定义分享内容
+		onShareAppMessage(res) {
+		},
+		// 若需要支持分享到朋友圈（微信小程序 2.11.3+）
+		onShareTimeline() {
 		}
 	}
 </script>

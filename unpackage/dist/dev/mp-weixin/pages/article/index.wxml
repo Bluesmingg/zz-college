@@ -1,1 +1,0 @@
-<view class="content-page bsb p16 data-v-fd1fc04a"><view class="fz20 fw mt12 data-v-fd1fc04a">{{a}}</view><view class="fz12 text-color-grey mt4 data-v-fd1fc04a">{{b}}</view><view class="line mt24 mb24 data-v-fd1fc04a"></view><view class="fz14 lh22 mt24 data-v-fd1fc04a"><rich-text class="data-v-fd1fc04a" nodes="{{c}}"/></view></view>

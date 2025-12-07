@@ -1,5 +1,5 @@
 import App from './App'
-
+const a = '61643fe8f79f34d168364e6177bf900d'
 // #ifndef VUE3
 import Vue from 'vue'
 import './uni.promisify.adaptor'
@@ -27,7 +27,6 @@ const onHandleSwPage = (url) => {
 	})
 }
 const onHandleNtPage = (url) => {
-	console.log('玛丽隔壁de', url)
 	uni.navigateTo({
 		url: url,
 		fail: err => {

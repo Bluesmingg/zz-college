@@ -456,7 +456,26 @@
 					}
 				})
 			}
-		}
+		},
+		
+		// 自定义分享内容
+		onShareAppMessage(res) {
+			// res.from 可判断触发分享的来源：button（按钮触发）、menu（右上角菜单触发）
+			// return {
+			//   title: '广西科技大学', // 分享标题
+			//   path: '/pages/index/index', // 分享路径（必须是当前小程序内的页面）
+			//   imageUrl: 'https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-banner_1753082773147.png', // 分享封面图（建议尺寸 5:4，300*240px）
+			//   // desc: '这是分享的描述信息' // 可选，部分场景会显示
+			// }
+		},
+		// 若需要支持分享到朋友圈（微信小程序 2.11.3+）
+		onShareTimeline() {
+			// return {
+			//   title: '分享到朋友圈',
+			//   query: 'id=123', // 页面参数
+			//   // imageUrl: '/static/share-cover.png' // 封面图（建议 1200*630px）
+			// }
+		},
 	}
 </script>
 <style scoped lang="scss">

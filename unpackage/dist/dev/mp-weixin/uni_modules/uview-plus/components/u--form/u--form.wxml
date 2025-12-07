@@ -1,1 +1,0 @@
-<uv-form wx:if="{{b}}" class="r" u-s="{{['d']}}" u-r="uForm" u-i="535a1be0-0" bind:__l="__l" u-p="{{b}}"><slot/></uv-form>

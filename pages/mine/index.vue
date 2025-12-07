@@ -5,18 +5,18 @@
 		<view class="mlr24">
 			<view class="mt24 flex alc">
 				<view class="flex">
-					<img src="https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-default-header_1753092387625.png" class="header-img" />
+					<!-- <img src="https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-default-header_1753092387625.png" class="header-img" /> -->
 				</view>
 				<view class="ml24">
-					<view class="fz20 fw">
+					<!-- <view class="fz20 fw">
 						点击登录
-					</view>
+					</view> -->
 					<view class="fz12 mt4">
 						Hi，欢迎来到广西科技大学
 					</view>
 				</view>
 			</view>
-			<view class="flex alc jsp user-tab mt24">
+			<!-- <view class="flex alc jsp user-tab mt24">
 				<view class="box-xs flex jc alc fz16 bgw flex1 br16 ptb12">
 					<view class="mr12">
 						个人资料
@@ -29,7 +29,7 @@
 					</view>
 					<img class="user-tab-img" src="https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250807/mini-program-myx_1754561564953.png" alt="" />
 				</view>
-			</view>
+			</view> -->
 			
 			<view class="bgw br16 plr16 ptb12 mt24 user-menu">
 				<view class="list-items flex jsp alc ptb16" @click="$onHandleNtPage('/pages/contact/detail')">
@@ -54,7 +54,7 @@
 						<u-icon name="arrow-right" size="12" color="#ffffff" ></u-icon>
 					</view>
 				</view>
-				<view class="list-items flex jsp alc ptb16">
+				<!-- <view class="list-items flex jsp alc ptb16">
 					<view class="flex">
 						<image class="list-icon" src="https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250807/mini-program-aixin_1754557488364.png" mode=""></image>
 						<view class="fz16 ml12">
@@ -64,7 +64,7 @@
 					<view class="next-btn plr6 flex br16 alc bg-blue">
 						<u-icon name="arrow-right" size="12" color="#ffffff" ></u-icon>
 					</view>
-				</view>
+				</view> -->
 				<view class="list-items flex jsp alc ptb16">
 					<button open-type="share" class="button-share" plain="true" type="default">
 						<view class="flex">

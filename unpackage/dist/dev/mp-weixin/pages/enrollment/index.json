@@ -1,6 +1,0 @@
-{
-  "navigationBarTitleText": "uni-app",
-  "usingComponents": {
-    "tabbar": "../../wxcomponents/tabBars/index"
-  }
-}

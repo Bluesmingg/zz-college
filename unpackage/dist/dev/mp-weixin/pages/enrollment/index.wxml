@@ -1,1 +1,0 @@
-<view class="content"> sdddd ��ֿ��� </view><tabbar wx:if="{{a}}" u-i="3b979e97-0" bind:__l="__l" u-p="{{a}}"/>

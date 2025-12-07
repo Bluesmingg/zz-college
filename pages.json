@@ -177,7 +177,7 @@
 			"path" : "pages/QA/index",
 			"style" : 
 			{
-				"navigationBarTitleText" : "智能答疑"
+				"navigationBarTitleText" : "加载中"
 			}
 		},
 		{
@@ -222,7 +222,7 @@
 			"pagePath": "pages/QA/index",
 			"iconPath": "/static/image/status.png",
 			"selectedIconPath": "/static/image/status-select.png",
-			"text": "智能答疑"
+			"text": ""
 		}, {
 			"pagePath": "pages/mine/index",
 			"iconPath": "/static/image/mine.png",

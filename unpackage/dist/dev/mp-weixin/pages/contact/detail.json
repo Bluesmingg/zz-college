@@ -1,8 +1,0 @@
-{
-  "navigationBarTitleText": "联系招办",
-  "navigationStyle": "custom",
-  "usingComponents": {
-    "u-navbar": "../../uni_modules/uview-plus/components/u-navbar/u-navbar",
-    "u-sticky": "../../uni_modules/uview-plus/components/u-sticky/u-sticky"
-  }
-}

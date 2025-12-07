@@ -92,7 +92,13 @@ export default {
         current: url
       });
     }
-  }
+  },
+		// 自定义分享内容
+		onShareAppMessage(res) {
+		},
+		// 若需要支持分享到朋友圈（微信小程序 2.11.3+）
+		onShareTimeline() {
+		}
 }
 </script>
 

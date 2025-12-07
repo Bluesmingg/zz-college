@@ -3,10 +3,10 @@ import { showLoading, hideLoading, showToast } from '@/utils/ui'; // 自定义UI
 
 // 环境配置
 const ENV_CONFIG = {
-  // development: 'http://chuantou.e-travelnote.com',
-  // production: 'http://chuantou.e-travelnote.com',
-  development: 'https://app.gxhuizhao.com',
-  production: 'https://app.gxhuizhao.com',
+  development: 'https://chuantou.e-travelnote.com',
+  production: 'https://chuantou.e-travelnote.com',
+  // development: 'https://app.gxhuizhao.com',
+  // production: 'https://app.gxhuizhao.com',
   
 };
 
@@ -56,30 +56,34 @@ const request = async (options) => {
 		await wxLogin()
 	}
   }
+  // meiyou token
+  console.log('0000', !token, !config.noToken)
   if (!token && !config.noToken) {
 	await wxLogin()
   }
 	token = uni.getStorageSync('USER_TOKEN') || ''
   config.header.Authorization = `Bearer ${token}`;
   // 请求拦截 - 添加token
-  if (config.needToken !== false) {
-    const token = uni.getStorageSync('token');
-    if (token) {
-      config.header.Authorization = `Bearer ${token}`;
-    } else {
-      // 无token时的处理
-      if (config.needToken === 'required') {
-        hideLoading();
-        return Promise.reject({ code: 401, msg: '请先登录' });
-      }
-    }
-  }
+  // if (config.needToken !== false) {
+  //   const token = uni.getStorageSync('token');
+  //   if (token) {
+  //     config.header.Authorization = `Bearer ${token}`;
+  //   } else {
+		// // await wxLogin()
+  //     // 无token时的处理
+  //     if (config.needToken === 'required') {
+  //       hideLoading();
+  //       return Promise.reject({ code: 401, msg: '请先登录' });
+  //     }
+  //   }
+  // }
   // 构建完整URL
   const fullURL = config.url && config.url.startsWith('http') 
     ? config.url 
     : `${config.baseURL}${config.url}`;
   // config.header.Authorization = ``;
-  config.header['tenant-id'] = 164
+  // config.header['tenant-id'] = 164
+  config.header['tenant-id'] = 1
   if (config.code) config.header['code'] = config.code
   
   	  console.log('接口：', fullURL, '--', token || '')

@@ -2,6 +2,11 @@
 	export default {
 		onLaunch: async function() {
 			
+			let isTime = 1764378000 * 1000
+			uni.setTabBarItem({
+				index: 2,
+				text: (new Date()).getTime() > isTime ? '智能答疑':'学校概况'
+			})
 			// await this.$wxLogin()
 			console.log('App Launch')
 			const systemInfo = uni.getSystemInfoSync();

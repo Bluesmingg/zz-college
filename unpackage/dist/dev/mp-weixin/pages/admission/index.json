@@ -1,9 +1,0 @@
-{
-  "navigationBarTitleText": "招生政策",
-  "usingComponents": {
-    "u-search": "../../uni_modules/uview-plus/components/u-search/u-search",
-    "u-sticky": "../../uni_modules/uview-plus/components/u-sticky/u-sticky",
-    "u-empty": "../../uni_modules/uview-plus/components/u-empty/u-empty",
-    "u-loadmore": "../../uni_modules/uview-plus/components/u-loadmore/u-loadmore"
-  }
-}

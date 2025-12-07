@@ -14,7 +14,7 @@
 		<!-- 右上角背景图 -->
 		<!-- <view class="bg-logo"></view> -->
 		<view class="mt24 ml24">
-			<image mode="widthFix" class="school-logo ml12" src="https://cdn.gxhuizhao.com/20250813/mini-program-kj-w-logo_1755055447063.png"></image>
+			<image mode="widthFix" class="school-logo ml12" src="https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250813/mini-program-kj-w-logo_1755055447063.png"></image>
 		</view>
 		<view class="p16">
 			<view class="br16 bgw p12 mt12 cls-fl" v-for="(item, index) in list" :key="index">
@@ -53,7 +53,7 @@
 			
 			<!-- <view class="br16 bgw p12 mt12">
 				<view class="flex alc">
-					<image mode="widthFix" class="sc-icon mr12" src="https://cdn.gxhuizhao.com/20250723/mini-program-phone_1753249243452.png"></image> 招办电话
+					<image mode="widthFix" class="sc-icon mr12" src="https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250723/mini-program-phone_1753249243452.png"></image> 招办电话
 				</view>
 				<view class="mt12 flex p12 jsp br16 bgg alc fz14">
 					<view class="">
@@ -69,7 +69,7 @@
 				
 				
 				<view class="flex alc mt12">
-					<image mode="widthFix" class="sc-icon mr12" src="https://cdn.gxhuizhao.com/20250723/mini-program-email_1753249206958.png"></image> 邮政编码
+					<image mode="widthFix" class="sc-icon mr12" src="https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250723/mini-program-email_1753249206958.png"></image> 邮政编码
 				</view>
 				<view class="mt12 flex p12 jsp br16 bgg alc fz14">
 					<view class="">
@@ -78,7 +78,7 @@
 				</view>
 				
 				<view class="flex alc mt12">
-					<image mode="widthFix" class="sc-icon mr12" src="https://cdn.gxhuizhao.com/20250723/mini-program-chuanz_1753249197963.png"></image> 传真
+					<image mode="widthFix" class="sc-icon mr12" src="https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250723/mini-program-chuanz_1753249197963.png"></image> 传真
 				</view>
 				<view class="mt12 flex p12 jsp br16 bgg alc fz14">
 					<view class="">
@@ -87,7 +87,7 @@
 				</view>
 				
 				<view class="flex alc mt12">
-					<image mode="widthFix" class="sc-icon mr12" src="https://cdn.gxhuizhao.com/20250723/mini-program-yx_1753249257293.png"></image> 邮箱
+					<image mode="widthFix" class="sc-icon mr12" src="https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250723/mini-program-yx_1753249257293.png"></image> 邮箱
 				</view>
 				<view class="mt12 flex p12 jsp br16 bgg alc fz14">
 					<view class="">
@@ -99,7 +99,7 @@
 			
 			<view class="br16 bgw p12 mt12">
 				<view class="flex alc">
-					<image mode="widthFix" class="sc-icon mr12" src="https://cdn.gxhuizhao.com/20250723/mini-program-net_1753249238938.png"></image> 广西科技大学招生信息网
+					<image mode="widthFix" class="sc-icon mr12" src="https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250723/mini-program-net_1753249238938.png"></image> 广西科技大学招生信息网
 				</view>
 				<view class="mt12 flex p12 jsp br16 bgg alc fz14">
 					<view class="">
@@ -110,11 +110,11 @@
 			
 			<view class="br16 bgw p12 mt12">
 				<view class="flex alc">
-					<image mode="widthFix" class="sc-icon mr12" src="https://cdn.gxhuizhao.com/20250723/mini-program-zs_1753249261985.png"></image> 招办小程序
+					<image mode="widthFix" class="sc-icon mr12" src="https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250723/mini-program-zs_1753249261985.png"></image> 招办小程序
 				</view>
 				<view class="mt12 flex p12 br16 bgg alc fz14">
 					<view class="">
-						<image class="qr-code" src="https://cdn.gxhuizhao.com/20250814/mini-program-qrcode_1755184818481.jpg" mode="widthFix"></image>
+						<image class="qr-code" src="https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250814/mini-program-qrcode_1755184818481.jpg" mode="widthFix"></image>
 					</view>
 					<view class="ml12">
 						长按识别二维码
@@ -124,11 +124,11 @@
 			
 			<view class="br16 bgw p12 mt12">
 				<view class="flex alc">
-					<image mode="widthFix" class="sc-icon mr12" src="https://cdn.gxhuizhao.com/20250723/mini-program-gz_1753249218437.png"></image> 学校公众号
+					<image mode="widthFix" class="sc-icon mr12" src="https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250723/mini-program-gz_1753249218437.png"></image> 学校公众号
 				</view>
 				<view class="mt12 flex p12 br16 bgg alc fz14">
 					<view class="">
-						<image class="qr-code" src="https://cdn.gxhuizhao.com/20250814/mini-program-qrcode-gz_1755184825011.png" mode="widthFix"></image>
+						<image class="qr-code" src="https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250814/mini-program-qrcode-gz_1755184825011.png" mode="widthFix"></image>
 					</view>
 					<view class="ml12">
 						长按识别二维码
@@ -226,6 +226,12 @@
 			        landlines: filteredLandlines
 			    };
 			}
+		},
+		// 自定义分享内容
+		onShareAppMessage(res) {
+		},
+		// 若需要支持分享到朋友圈（微信小程序 2.11.3+）
+		onShareTimeline() {
 		}
 	}
 </script>
