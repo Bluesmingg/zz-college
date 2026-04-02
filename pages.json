@@ -1,9 +1,30 @@
 {
-	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+	"pages": [
 		{
 			"path": "pages/index/index",
 			"style": {
 				"navigationBarTitleText": "首页",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/query/index",
+			"style": {
+				"navigationBarTitleText": "录取查询",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/school/info",
+			"style": {
+				"navigationBarTitleText": "学校概况",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/mine/index",
+			"style": {
+				"navigationBarTitleText": "我的",
 				"navigationStyle": "custom"
 			}
 		},
@@ -15,176 +36,136 @@
 			}
 		},
 		{
-			"path": "pages/enrollment/index",
+			"path": "pages/majorsInfo/index",
 			"style": {
-				"navigationBarTitleText": "uni-app"
+				"navigationBarTitleText": "专业介绍"
 			}
 		},
 		{
-			"path": "pages/school/index",
+			"path": "pages/article/index",
 			"style": {
-				"navigationBarTitleText": "uni-app"
+				"navigationBarTitleText": "文章详情"
 			}
 		},
 		{
-			"path": "pages/mine/index",
+			"path": "pages/admission/index",
 			"style": {
-				"navigationBarTitleText": "我的",
+				"navigationBarTitleText": "招生政策"
+			}
+		},
+		{
+			"path": "pages/history/index",
+			"style": {
+				"navigationBarTitleText": "历年分数"
+			}
+		},
+		{
+			"path": "pages/contact/index",
+			"style": {
+				"navigationBarTitleText": "联系方式",
 				"navigationStyle": "custom"
 			}
 		},
 		{
-			"path" : "pages/majorsInfo/index",
-			"style" : 
-			{
-				"navigationBarTitleText" : "专业介绍"
+			"path": "pages/plan/index",
+			"style": {
+				"navigationBarTitleText": "招生计划"
 			}
 		},
 		{
-			"path" : "pages/article/index",
-			"style" : 
-			{
-				"navigationBarTitleText" : "文章详情"
-			}
-		},
-		{
-			"path" : "pages/admission/index",
-			"style" : 
-			{
-				"navigationBarTitleText" : "招生政策"
-			}
-		},
-		{
-			"path" : "pages/history/index",
-			"style" : 
-			{
-				"navigationBarTitleText" : "历年分数"
-			}
-		},
-		{
-			"path" : "pages/school/info",
-			"style" : 
-			{
-				"navigationBarTitleText" : "学校概况"
-			}
-		},
-		{
-			"path" : "pages/contact/index",
-			"style" : 
-			{
-				"navigationBarTitleText" : "联系方式",
-				"navigationStyle": "custom"
-			}
-		},
-		{
-			"path" : "pages/plan/index",
-			"style" : 
-			{
-				"navigationBarTitleText" : "招生计划"
-			}
-		},
-		{
-			"path" : "pages/verify/index",
-			"style" : 
-			{
-				"navigationBarTitleText" : "人身核验",
+			"path": "pages/verify/index",
+			"style": {
+				"navigationBarTitleText": "人身核验",
 				"usingComponents": {
 					"verify-mp": "/wxcomponents/verify_mpsdk/indexCom"
 				}
 			}
 		},
 		{
-			"path" : "pages/contact/detail",
-			"style" : 
-			{
-				"navigationBarTitleText" : "联系招办",
+			"path": "pages/contact/detail",
+			"style": {
+				"navigationBarTitleText": "联系招办",
 				"navigationStyle": "custom"
 			}
 		},
 		{
-			"path" : "pages/notice/index",
-			"style" : 
-			{
-				"navigationBarTitleText" : "录取通知"
+			"path": "pages/notice/index",
+			"style": {
+				"navigationBarTitleText": "录取通知"
 			}
 		},
 		{
-			"path" : "pages/landscape/index",
-			"style" : 
-			{
-				"navigationBarTitleText" : "校园风光"
+			"path": "pages/landscape/index",
+			"style": {
+				"navigationBarTitleText": "校园风光"
 			}
 		},
 		{
-			"path" : "pages/landscape/test",
-			"style" : 
-			{
-				"navigationBarTitleText" : "加载中"
+			"path": "pages/landscape/test",
+			"style": {
+				"navigationBarTitleText": "加载中"
 			}
 		},
 		{
-			"path" : "pages/questions/index",
-			"style" : 
-			{
-				"navigationBarTitleText" : "常见问题",
+			"path": "pages/questions/index",
+			"style": {
+				"navigationBarTitleText": "常见问题",
 				"navigationStyle": "custom"
 			}
 		},
 		{
-			"path" : "pages/mine/webview",
-			"style" : 
-			{
-				"navigationBarTitleText" : "webview"
+			"path": "pages/mine/webview",
+			"style": {
+				"navigationBarTitleText": "webview"
 			}
 		},
 		{
-			"path" : "pages/majorsInfo/list",
-			"style" : 
-			{
-				"navigationBarTitleText" : "院系专业",
+			"path": "pages/majorsInfo/list",
+			"style": {
+				"navigationBarTitleText": "院系专业",
 				"navigationStyle": "custom"
 			}
 		},
 		{
-			"path" : "pages/majors/indexDetail",
-			"style" : 
-			{
-				"navigationBarTitleText" : "院系专业"
+			"path": "pages/majors/indexDetail",
+			"style": {
+				"navigationBarTitleText": "院系专业"
 			}
 		},
 		{
-			"path" : "pages/video/index",
-			"style" : 
-			{
-				"navigationBarTitleText" : "加载中"
+			"path": "pages/video/index",
+			"style": {
+				"navigationBarTitleText": "加载中"
 			}
 		},
 		{
-			"path" : "pages/majorsInfo/listTabbar",
-			"style" : 
-			{
-				"navigationBarTitleText" : "学院专业"
+			"path": "pages/majorsInfo/listTabbar",
+			"style": {
+				"navigationBarTitleText": "学院专业"
 			}
 		},
 		{
-			"path" : "pages/admission/list",
-			"style" : 
-			{
-				"navigationBarTitleText" : "加载中"
+			"path": "pages/admission/list",
+			"style": {
+				"navigationBarTitleText": "加载中"
 			}
 		},
 		{
-			"path" : "pages/QA/index",
-			"style" : 
-			{
-				"navigationBarTitleText" : "加载中"
+			"path": "pages/enrollment/index",
+			"style": {
+				"navigationBarTitleText": "报名管理"
 			}
 		},
 		{
-			"path" : "pages/webview/index",
-			"style" : 
-			{
-				"navigationBarTitleText" : "加载中"
+			"path": "pages/QA/index",
+			"style": {
+				"navigationBarTitleText": "智能答疑"
+			}
+		},
+		{
+			"path": "pages/webview/index",
+			"style": {
+				"navigationBarTitleText": "加载中"
 			}
 		}
 	],
@@ -196,7 +177,6 @@
 	},
 	"uniIdRouter": {},
 	"tabBar": {
-		// "custom": true,  // 关键配置：启用自定义 tabBar
 		"color": "#333333",
 		"selectedColor": "#00618E",
 		"borderStyle": "black",
@@ -212,12 +192,6 @@
 			"selectedIconPath": "/static/image/major-select.png",
 			"text": "学院专业"
 		}, 
-		// {
-		// 	"pagePath": "pages/school/index",
-		// 	"iconPath": "/static/image/res.png",
-		// 	"selectedIconPath": "/static/image/res.png",
-		// 	"text": ""
-		// }, 
 		{
 			"pagePath": "pages/QA/index",
 			"iconPath": "/static/image/status.png",

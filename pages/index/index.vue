@@ -28,19 +28,25 @@
 				<image v-else class="banner" src="https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-banner_1753082773147.png" mode="heightFix" :style="{ height: imgHeights[index] + 'px' }"></image>
 		</view>
 		<view class="content" :style="{paddingBottom: $vw(96)}">
-			<view class="menu ptb12 mlr16 br16">
-				<up-grid
-					border
-				>
-					<up-grid-item
+			<!-- 功能菜单区域 -->
+			<view class="menu-section mlr16 mt24">
+				<view class="menu-header flex jsp alc mb16">
+					<text class="fz18 fw text-dominant">快捷入口</text>
+					<text class="fz12 text-color-grey">快速访问常用功能</text>
+				</view>
+				<view class="menu-grid">
+					<view 
 						v-for="(baseListItem,baseListIndex) in baseList"
 						:key="baseListIndex"
+						class="menu-item br16 bgw"
 						@click="handleToPage(baseListItem.url)"
 					>
-						<image class="menu-icon" :src="baseListItem.img" alt="" />
-						<text class="grid-text fz12">{{baseListItem.title}}</text>
-					</up-grid-item>
-				</up-grid>
+						<view class="menu-icon-container">
+							<image class="menu-icon" :src="baseListItem.img" mode="aspectFit" />
+						</view>
+						<text class="menu-title fz14 fw mt8">{{baseListItem.title}}</text>
+					</view>
+				</view>
 			</view>
 			<view class="notify ovh mlr16 br16 mt12 bgw br100" v-if="jsonData.articleTop5.length">
 				 <!-- url="/pages/componentsB/tag/tag" -->
@@ -275,40 +281,52 @@
 				title: 'Hello',
 				baseList: [  
 					{  
-						name: 'photo',  
+						name: 'school',  
 						title: '学校概况',
-						img: 'https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-menu-home_1753090428473.png',
+						img: '/static/image/home/menu-school.png',
 						url: '/pages/school/info'
 					},  
 					{  
-						name: 'lock',  
-						title: '专业介绍',
-						img: 'https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-menu-major_1753090434833.png',
+						name: 'major',  
+						title: '院系专业',
+						img: '/static/image/home/menu-major.png',
 						url: '/pages/majorsInfo/list'
 					},  
 					{  
-						name: 'star',  
+						name: 'query',  
+						title: '录取查询',
+						img: '/static/image/home/menu-query.png',
+						url: '/pages/query/index'
+					},
+					{  
+						name: 'contact',  
 						title: '联系方式',
-						img: 'https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-menu-contant_1753090399212.png',
+						img: '/static/image/home/menu-contact.png',
 						url: '/pages/contact/detail'
 					},
 					{  
-						name: 'photo',  
+						name: 'admission',  
 						title: '招生动态',
-						img: 'https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-menu-status_1753090444682.png',
+						img: '/static/image/home/menu-admission.png',
 						url: '/pages/admission/index'
 					},  
 					{  
-						name: 'lock',  
+						name: 'plan',  
 						title: '招生计划',
-						img: 'https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-menu-plan_1753090439552.png',
+						img: '/static/image/home/menu-plan.png',
 						url: '/pages/plan/index'
 					},  
 					{  
-						name: 'star',  
+						name: 'history',  
 						title: '历年分数',
-						img: 'https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-menu-history_1753090420896.png',
+						img: '/static/image/home/menu-history.png',
 						url: '/pages/history/index'
+					},
+					{  
+						name: 'verify',  
+						title: '人脸核验',
+						img: '/static/image/home/menu-verify.png',
+						url: '/pages/verify/index'
 					},  
 				],
 				show: false,
@@ -506,44 +524,56 @@
 		width: vw375(375);
 	}
 	.menu {
-		background-color: #ffffff;
-		// margin-top: vw375(-12);
+		background: linear-gradient(135deg, #FFFFFF 0%, #F8FBFF 100%);
+		box-shadow: 0 vw(4) vw(20) rgba(0, 97, 142, 0.08);
+		border: vw(1) solid rgba(0, 97, 142, 0.1);
 	}
 	.content {
-		// min-height: vw375(800);
+		min-height: 100vh;
 		width: 100vw;
-		background: url(/static/image/home/line-area.png) no-repeat;
-		background-size: 100%;
+		background: linear-gradient(180deg, #00618E 0%, #F0F3F5 30%, #F0F3F5 100%);
 		box-sizing: border-box;
 	}
 	
 	.bottom-box {
-		background-color: #F0F3F5;
-		// background: #F0F3F5 url(/static/image/home/m.png) no-repeat;
-		// min-height: 100vh;
+		background: linear-gradient(180deg, #F0F3F5 0%, #FFFFFF 100%);
 	}
 	.notify {
-		border-radius: 60px;
-		border: vw375(1) dashed #00618E;
+		border-radius: vw(40);
+		background: linear-gradient(90deg, rgba(0, 97, 142, 0.1) 0%, rgba(0, 97, 142, 0.05) 100%);
+		border: vw(1) dashed rgba(0, 97, 142, 0.3);
 	}
 	.bg-title {
-		background-image: url(https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250721/mini-program-item-header_1753090358193.png);
-		background-size: 101% 100%;
-		width: vw375(280);
-		height: vw375(46);
-		line-height: vw375(46);
+		background: linear-gradient(90deg, #00618E 0%, #0085C9 100%);
+		width: vw(280);
+		height: vw(46);
+		line-height: vw(46);
+		border-radius: vw(8) vw(8) 0 0;
 		box-sizing: border-box;
+		color: #FFFFFF;
+		padding-left: vw(12);
+		font-weight: 600;
 	}
 	.content-box {
-		border-bottom-left-radius: vw375(16);
-		border-bottom-right-radius: vw375(16);
-		margin-top: -1px;
+		background: linear-gradient(180deg, #FFFFFF 0%, #F8FBFF 100%);
+		border-bottom-left-radius: vw(16);
+		border-bottom-right-radius: vw(16);
+		border: vw(1) solid rgba(0, 97, 142, 0.1);
+		border-top: none;
+		margin-top: 0;
 	}
 	.content-box-list {
-		line-height: vw375(26);
-		padding: 0 vw375(8);
-		border-radius: vw375(4);
-		border: vw375(0.5) dashed rgba(0, 97, 255, 0.3);
+		line-height: vw(26);
+		padding: 0 vw(8);
+		border-radius: vw(4);
+		background: linear-gradient(90deg, rgba(0, 97, 142, 0.05) 0%, rgba(0, 97, 142, 0.02) 100%);
+		border: vw(0.5) dashed rgba(0, 97, 142, 0.2);
+		transition: all 0.3s ease;
+		
+		&:active {
+			background: linear-gradient(90deg, rgba(0, 97, 142, 0.1) 0%, rgba(0, 97, 142, 0.05) 100%);
+			transform: translateY(-1px);
+		}
 	}
 	.content-box .content-box-list:not(:last-child) {
 		margin-bottom: vw(4);
@@ -557,19 +587,61 @@
 	.title-box {
 		line-height: vw375(56);
 	}
+	.next-btn {
+		background: linear-gradient(135deg, #E19559 0%, #FFB366 100%);
+		width: vw(24);
+		height: vw(24);
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		border-radius: vw(12);
+		box-shadow: 0 vw(2) vw(8) rgba(225, 149, 89, 0.3);
+		transition: all 0.3s ease;
+		
+		&:active {
+			transform: scale(0.95);
+			box-shadow: 0 vw(1) vw(4) rgba(225, 149, 89, 0.2);
+		}
+	}
+	.bg-blue {
+		background: linear-gradient(135deg, #00618E 0%, #0085C9 100%)!important;
+		box-shadow: 0 vw(2) vw(8) rgba(0, 97, 142, 0.3);
+	}
 	.img-list {
-		width: vw375(160);
-		flex: 0 0 vw375(160);
-		height: vw375(90);
-		border-radius: vw375(8);
+		width: vw(160);
+		flex: 0 0 vw(160);
+		height: vw(90);
+		border-radius: vw(12);
 		overflow: hidden;
+		background: linear-gradient(135deg, #FFFFFF 0%, #F0F3F5 100%);
+		transition: all 0.3s ease;
+		border: vw(1) solid rgba(0, 97, 142, 0.1);
+		
+		&:active {
+			transform: scale(0.98);
+			box-shadow: 0 vw(4) vw(12) rgba(0, 97, 142, 0.15);
+		}
 	}
 	.image-list-res {
-		width: vw375(160);
-		flex: 0 0 vw375(160);
-		height: vw375(90);
-		border-radius: vw375(8);
+		width: vw(160);
+		flex: 0 0 vw(160);
+		height: vw(90);
+		border-radius: vw(12);
 		overflow: hidden;
+		position: relative;
+		background: linear-gradient(135deg, #FFFFFF 0%, #F0F3F5 100%);
+		border: vw(1) solid rgba(0, 97, 142, 0.1);
+		
+		&::after {
+			content: '';
+			position: absolute;
+			top: 0;
+			left: 0;
+			right: 0;
+			bottom: 0;
+			background: linear-gradient(0deg, rgba(0, 0, 0, 0.4) 0%, transparent 60%);
+			border-radius: vw(12);
+		}
 	}
 	.img-box {
 		// width: 100vw;
@@ -662,5 +734,59 @@
 		width: 100%;
 		left: 0;
 		bottom: 0;
+	}
+	
+	/* 新的菜单样式 */
+	.menu-section {
+		margin-bottom: vw(32);
+	}
+	
+	.menu-header {
+		padding: 0 vw(4);
+	}
+	
+	.menu-grid {
+		display: grid;
+		grid-template-columns: repeat(4, 1fr);
+		gap: vw(12);
+	}
+	
+	.menu-item {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		padding: vw(16) vw(8);
+		box-shadow: 0 vw(2) vw(8) rgba(0, 97, 142, 0.08);
+		border: vw(1) solid rgba(0, 97, 142, 0.1);
+		transition: all 0.3s ease;
+		
+		&:active {
+			transform: translateY(-2px);
+			box-shadow: 0 vw(4) vw(12) rgba(0, 97, 142, 0.12);
+			background: linear-gradient(180deg, #FFFFFF 0%, #F8FBFF 100%);
+		}
+	}
+	
+	.menu-icon-container {
+		width: vw(48);
+		height: vw(48);
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		background: linear-gradient(135deg, rgba(0, 97, 142, 0.1) 0%, rgba(0, 97, 142, 0.05) 100%);
+		border-radius: vw(12);
+		padding: vw(8);
+	}
+	
+	.menu-icon {
+		width: vw(32);
+		height: vw(32);
+	}
+	
+	.menu-title {
+		color: #333333;
+		text-align: center;
+		line-height: 1.4;
 	}
 </style>

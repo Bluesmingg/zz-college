@@ -78,6 +78,16 @@ $uni-color-paragraph: #3F536E; // 文章段落颜色
 $uni-font-size-paragraph:15px;
 
 $cus-color-dominant: #00618E;
+$cus-color-secondary: #E19559;
+$cus-color-accent: #0085C9;
+$cus-color-light: #F0F3F5;
+$cus-color-light-bg: #F8FBFF;
+
+// 渐变颜色
+$gradient-primary: linear-gradient(135deg, #00618E 0%, #0085C9 100%);
+$gradient-secondary: linear-gradient(135deg, #E19559 0%, #FFB366 100%);
+$gradient-light: linear-gradient(135deg, #FFFFFF 0%, #F0F3F5 100%);
+$gradient-card: linear-gradient(180deg, #FFFFFF 0%, #F8FBFF 100%);
 
 @use "sass:math";
 
@@ -313,5 +323,138 @@ image {
 .dib {
 	display: inline-block!important
 }
+
+// 通用的卡片样式
+.card {
+	background: $gradient-card;
+	border-radius: vw(16);
+	border: vw(1) solid rgba(0, 97, 142, 0.1);
+	box-shadow: 0 vw(4) vw(12) rgba(0, 97, 142, 0.08);
+	padding: vw(20);
+	
+	&.shadow-light {
+		box-shadow: 0 vw(2) vw(8) rgba(0, 97, 142, 0.05);
+	}
+	
+	&.shadow-heavy {
+		box-shadow: 0 vw(6) vw(20) rgba(0, 97, 142, 0.12);
+	}
+}
+
+// 按钮样式
+.btn {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: vw(48);
+	line-height: vw(48);
+	border-radius: vw(24);
+	font-size: vw(16);
+	font-weight: 600;
+	border: none;
+	transition: all 0.3s ease;
+	
+	&.btn-primary {
+		background: $gradient-primary;
+		color: #ffffff;
+		box-shadow: 0 vw(4) vw(12) rgba(0, 97, 142, 0.3);
+		
+		&:active {
+			transform: translateY(1px);
+			box-shadow: 0 vw(2) vw(6) rgba(0, 97, 142, 0.2);
+		}
+	}
+	
+	&.btn-secondary {
+		background: $gradient-secondary;
+		color: #ffffff;
+		box-shadow: 0 vw(4) vw(12) rgba(225, 149, 89, 0.3);
+		
+		&:active {
+			transform: translateY(1px);
+			box-shadow: 0 vw(2) vw(6) rgba(225, 149, 89, 0.2);
+		}
+	}
+	
+	&.btn-outline {
+		background: transparent;
+		color: #00618E;
+		border: vw(1) solid #00618E;
+		
+		&:active {
+			background: rgba(0, 97, 142, 0.1);
+		}
+	}
+	
+	&.disabled {
+		background: #CCCCCC;
+		opacity: 0.6;
+		cursor: not-allowed;
+	}
+}
+
+// 表单样式
+.form-item {
+	background-color: #F8FAFC;
+	border: vw(1) solid #E8EAED;
+	border-radius: vw(12);
+	padding: vw(16);
+	margin-bottom: vw(16);
+	
+	.form-label {
+		font-size: vw(14);
+		font-weight: 500;
+		color: #333333;
+		display: block;
+		margin-bottom: vw(8);
+	}
+	
+	.form-input {
+		font-size: vw(16);
+		height: vw(24);
+		line-height: vw(24);
+		background-color: transparent;
+		width: 100%;
+	}
+	
+	.placeholder {
+		color: #999999;
+		font-size: vw(14);
+	}
+}
+
+// 标题样式
+.section-title {
+	font-size: vw(20);
+	font-weight: bold;
+	color: #333333;
+	margin-bottom: vw(8);
+	
+	&.with-desc {
+		margin-bottom: vw(4);
+	}
+}
+
+.section-desc {
+	font-size: vw(12);
+	color: #999999;
+}
+
+// 间距工具类
+.gap-4 { gap: vw(4); }
+.gap-8 { gap: vw(8); }
+.gap-12 { gap: vw(12); }
+.gap-16 { gap: vw(16); }
+.gap-24 { gap: vw(24); }
+
+// 颜色工具类
+.text-dominant { color: $cus-color-dominant; }
+.text-secondary { color: $cus-color-secondary; }
+.text-accent { color: $cus-color-accent; }
+
+.bg-dominant { background-color: $cus-color-dominant; }
+.bg-secondary { background-color: $cus-color-secondary; }
+.bg-accent { background-color: $cus-color-accent; }
+.bg-light { background-color: $cus-color-light; }
 
 @import '@/uni_modules/uview-plus/theme.scss';
