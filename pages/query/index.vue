@@ -161,7 +161,8 @@
 						</view>
 					</view>
 				</view>
-
+			</view>
+			
 			<!-- 联系招办 -->
 			<view class="contact-card br16 bgw mt24">
 				<view class="card-header">
@@ -302,7 +303,12 @@
 				if (res.success) {
 					const data = res.data
 					this.resultTitle = '查询结果'
-					this.resultContent = `恭喜您！您已被我校${data.college}的${data.major}专业录取。\n\n录取编号：${data.admissionNumber}\n录取时间：${data.admissionDate}\n\n请等待录取通知书的发放。`
+					this.resultContent = `恭喜您！您已被我校${data.college}的${data.major}专业录取。
+
+录取编号：${data.admissionNumber}
+录取时间：${data.admissionDate}
+
+请等待录取通知书的发放。`
 				} else {
 					this.resultTitle = '查询结果'
 					this.resultContent = '未查询到您的录取信息。可能原因：\n1. 信息输入有误\n2. 录取批次尚未公布\n3. 未被我校录取\n\n如有疑问请联系招生办公室。'
