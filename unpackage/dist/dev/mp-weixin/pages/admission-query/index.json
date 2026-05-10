@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "录取查询",
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "custom-tabbar": "../../components/custom-tabbar/custom-tabbar"
+  }
+}

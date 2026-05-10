@@ -46,25 +46,19 @@
 						</view>
 					</view>
 					<view class="fz14 text-color-666 mt12 three-lines-ellipsis" style="display: none;">
-						<!-- <p>专业代码：080207</p>
-						<p>学制：标准学制4年，弹性学制3-6年。</p>
-						<p>学科门类：工学……</p> -->
+						<!-- <p>专业代码�?80207</p>
+						<p>学制：标准学�?年，弹性学�?-6年�?/p>
+						<p>学科门类：工学…�?/p> -->
 					</view>
 				</view>
 			</view>
 			
 		</view>
-		<!-- <tabbar :value="1"/> -->
 	</view>
 </template>
 
 <script>
-	import tabbar from '../../wxcomponents/tabBars'
 	export default {
-		// 注册组件
-		components: {
-			tabbar
-		},
 		data() {
 			return {
 				title: 'Hello',
@@ -109,10 +103,10 @@
 				})
 			}
 		},
-		// 自定义分享内容
+		// 自定义分享内�?
 		onShareAppMessage(res) {
 		},
-		// 若需要支持分享到朋友圈（微信小程序 2.11.3+）
+		// 若需要支持分享到朋友圈（微信小程�?2.11.3+�?
 		onShareTimeline() {
 		}
 	}
@@ -136,7 +130,7 @@
 		background: rgba(0,97,142,0.05);
 		border-radius: vw(12);
 	}
-	/* 样式穿透 */
+	/* 样式穿�?*/
 	::v-deep .u-tabs__wrapper__nav {
 	  justify-content: space-around; /* 使标签均匀分布 */
 	}
@@ -153,11 +147,11 @@
 	}
 	.three-lines-ellipsis {
 	  /* 必须设置宽度，否则可能不生效 */
-	  width: 300px; /* 根据需要调整宽度 */
+	  width: 300px; /* 根据需要调整宽�?*/
 	  
-	  /* 核心属性 */
+	  /* 核心属�?*/
 	  display: -webkit-box;
-	  -webkit-line-clamp: 3; /* 显示的行数 */
+	  -webkit-line-clamp: 3; /* 显示的行�?*/
 	  -webkit-box-orient: vertical;
 	  
 	  /* 溢出隐藏并显示省略号 */

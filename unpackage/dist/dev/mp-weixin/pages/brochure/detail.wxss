@@ -1,0 +1,133 @@
+
+.page.data-v-3cc643d8 {
+  width: 100%;
+  min-height: 100vh;
+  background: #164596;
+  display: flex;
+  flex-direction: column;
+}
+.status-bar.data-v-3cc643d8 {
+  width: 100%;
+  background: #164596;
+}
+.header-area.data-v-3cc643d8 {
+  background: #164596;
+}
+.header.data-v-3cc643d8 {
+  padding: 40rpx 32rpx 28rpx;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.back-btn.data-v-3cc643d8 {
+  width: 60rpx;
+  height: 60rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.back-icon.data-v-3cc643d8 {
+  width: 40rpx;
+  height: 40rpx;
+}
+.header-placeholder.data-v-3cc643d8 {
+  width: 60rpx;
+}
+.header-title.data-v-3cc643d8 {
+  font-family: HarmonyOS Sans SC, HarmonyOS Sans SC;
+  font-weight: 500;
+  font-size: 32rpx;
+  color: #FFFFFF;
+  line-height: 38rpx;
+  text-align: center;
+}
+.content.data-v-3cc643d8 {
+  flex: 1;
+  overflow: hidden;
+  position: relative;
+  background: transparent;
+}
+.bg-content.data-v-3cc643d8 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+.scroll-area.data-v-3cc643d8 {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+}
+.content-inner.data-v-3cc643d8 {
+  padding: 28rpx 32rpx;
+  margin-right: 32rpx;
+}
+
+/* 白色盒子样式（参考招生章程） */
+.list-container.data-v-3cc643d8 {
+  width: 100%;
+  background: #FFFFFF;
+  border-radius: 20rpx;
+  padding: 36rpx 20rpx;
+  margin: 40rpx 0;
+}
+
+/* 加载状态 */
+.loading-state.data-v-3cc643d8 {
+  padding: 60rpx 0;
+  display: flex;
+  justify-content: center;
+}
+.loading-text.data-v-3cc643d8 {
+  font-size: 28rpx;
+  color: #999999;
+}
+
+/* 空状态 */
+.empty-state.data-v-3cc643d8 {
+  padding: 60rpx 0;
+  display: flex;
+  justify-content: center;
+}
+.empty-text.data-v-3cc643d8 {
+  font-size: 28rpx;
+  color: #999999;
+}
+
+/* 列表项样式（适配白色背景） */
+.list-item.data-v-3cc643d8 {
+  padding: 34rpx 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.list-item.data-v-3cc643d8:last-child {
+  border-bottom: none;
+}
+.list-item.data-v-3cc643d8:active {
+  background-color: #F5F5F5;
+}
+.item-title.data-v-3cc643d8 {
+  font-family: HarmonyOS Sans SC, HarmonyOS Sans SC;
+  font-weight: 400;
+  font-size: 28rpx;
+  color: #000000;
+  line-height: 40rpx;
+  flex: 1;
+  margin-right: 20rpx;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.item-date.data-v-3cc643d8 {
+  font-family: HarmonyOS Sans SC, HarmonyOS Sans SC;
+  font-weight: 400;
+  font-size: 22rpx;
+  color: #999999;
+  line-height: 32rpx;
+  flex-shrink: 0;
+}

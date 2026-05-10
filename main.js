@@ -37,11 +37,11 @@ const onHandleNtPage = (url) => {
 	})
 }
 const wxLogin = async () => {
+	// #ifdef MP-WEIXIN
 	uni.login({
 		success: async (res) => {
 			console.log(res)
 			let { code } = res
-			// uni.setStorageSync('WX_CODE', code)
 			const rlt = await request.get('/app-api/cms/wx/code2Session', {}, { code })
 			console.log('----', rlt)
 			uni.setStorageSync('USER_TOKEN', rlt)
@@ -50,32 +50,39 @@ const wxLogin = async () => {
 			console.log(err)
 		}
 	})
+	// #endif
 }
 const formatRichTextImage = (html) => {
   if (!html) return ''
   
-  // 1. 处理图片路径：确保是完整的http/https路径
-  let formattedHtml = html.replace(/<img[^>]*src="([^"]+)"[^>]*>/gi, (match, src) => {
-    // 如果是相对路径，添加域名前缀
+  // 1. 处理所有图片标签
+  let formattedHtml = html.replace(/<img\b[^>]*>/gi, (match) => {
+    // 提取 src 属性值
+    const srcMatch = match.match(/src\s*=\s*["']([^"']+)["']/i)
+    let src = srcMatch ? srcMatch[1] : ''
+    
+    // 如果是相对路径，添加域名前缀（保持原有逻辑）
     if (src && !/^https?:\/\//.test(src)) {
-      // 替换为你的图片服务器域名
       src = 'https://你的图片服务器域名' + src
     }
     
-    // 2. 添加图片样式：确保适应小程序宽度
-    return `<img src="${src}" style="max-width: 100% !important; height: auto !important; display: block; margin: 0 auto;" />`
+    // 提取其他需要保留的属性（alt, data-href 等）
+    const altMatch = match.match(/alt\s*=\s*["']([^"']*)["']/i)
+    const dataHrefMatch = match.match(/data-href\s*=\s*["']([^"']*)["']/i)
+    const alt = altMatch ? ` alt="${altMatch[1]}"` : ''
+    const dataHref = dataHrefMatch ? ` data-href="${dataHrefMatch[1]}"` : ''
+    
+    // 2. 构建新的图片标签：移除所有 width/height/style 属性，添加强制限制样式
+    return `<img src="${src}"${alt}${dataHref} style="max-width: 100% !important; height: auto !important; display: block !important; margin: 0 auto !important;" />`
   })
-  
-  // 3. 处理其他可能影响显示的标签样式
-  // formattedHtml = formattedHtml.replace(/<p[^>]*>/gi, '<p style="margin: 0.5em 0;">')
   
   return formattedHtml
 }
 const articleDetail = (item) => {
 	if (item.openMode == 1) {
-		uni.navigateTo({
-			url: '/pages/article/index?'+item.param + '&redisKey=' + item.redisKey
-		})
+		// uni.navigateTo({
+		// 	url: '/pages/article/index?'+item.param + '&redisKey=' + item.redisKey
+		// })
 	} else if (item.openMode == 2) {
 		uni.navigateTo({
 			url: `/pages/webview/index?src=${item.webLink}`

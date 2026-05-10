@@ -1,0 +1,160 @@
+
+.page.data-v-61667359 {
+  width: 100%;
+  min-height: 100vh;
+  background: #164596;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: calc(120rpx + env(safe-area-inset-bottom));
+}
+
+/* 状态栏占位 */
+.status-bar.data-v-61667359 {
+  width: 100%;
+  background: #164596;
+  flex-shrink: 0;
+}
+
+/* 顶部标题区域 */
+.header-area.data-v-61667359 {
+  background: #164596;
+  flex-shrink: 0;
+}
+.header.data-v-61667359 {
+  padding: 40rpx 32rpx 28rpx;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.back-btn.data-v-61667359 {
+  width: 60rpx;
+  height: 60rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.back-icon.data-v-61667359 {
+  width: 40rpx;
+  height: 40rpx;
+}
+.header-placeholder.data-v-61667359 {
+  width: 60rpx;
+}
+.header-title.data-v-61667359 {
+  font-family: HarmonyOS Sans SC, HarmonyOS Sans SC;
+  font-weight: 500;
+  font-size: 32rpx;
+  color: #FFFFFF;
+  line-height: 38rpx;
+  text-align: center;
+}
+
+/* 内容区域 */
+.content.data-v-61667359 {
+  flex: 1;
+  overflow: hidden;
+  position: relative;
+}
+
+/* 核心自适应容器 */
+.content-body.data-v-61667359 {
+  position: relative;
+  width: 100%;
+  min-height: 100%;
+}
+
+/* 背景图 */
+.bg-content.data-v-61667359 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+/* 顶部固定图 */
+.bg-image.data-v-61667359 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1;
+}
+.bg-sign.data-v-61667359 {
+  position: absolute;
+  top: 18rpx;
+  width: 550rpx;
+  z-index: 2;
+
+  /* 下面这两行是居中关键 */
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* 文字内容区 */
+.content-mask.data-v-61667359 {
+  position: relative;
+  z-index: 3;
+  padding: 40rpx 32rpx;
+}
+
+/* 占位块 - 把文字挤到顶部大图下方 */
+.top-placeholder.data-v-61667359 {
+  height: 400rpx;
+}
+
+/* 内容容器 */
+.content-container.data-v-61667359 {
+  background: transparent;
+  border-radius: 20rpx;
+  padding: 32rpx;
+  margin-top: 20rpx;
+}
+
+/* 加载中 */
+.loading-state.data-v-61667359 {
+  display: flex;
+  justify-content: center;
+  padding: 60rpx 0;
+}
+.loading-text.data-v-61667359 {
+  font-size: 28rpx;
+  color: #999999;
+}
+
+/* 空状态 */
+.empty-state.data-v-61667359 {
+  display: flex;
+  justify-content: center;
+  padding: 60rpx 0;
+}
+.empty-text.data-v-61667359 {
+  font-size: 28rpx;
+  color: #999999;
+}
+
+/* 内容区块 */
+.content-section.data-v-61667359 {
+  margin-bottom: 40rpx;
+}
+.content-section.data-v-61667359:last-child {
+  margin-bottom: 0;
+}
+
+/* 区块标题图 */
+.section-title.data-v-61667359 {
+  width: 100%;
+  height: 80rpx;
+  margin-bottom: 20rpx;
+}
+
+/* 区块内容 */
+.section-content.data-v-61667359 {
+  width: 100%;
+}
+
+/* 富文本内容 */
+.content-rich.data-v-61667359 {
+  width: 100%;
+}

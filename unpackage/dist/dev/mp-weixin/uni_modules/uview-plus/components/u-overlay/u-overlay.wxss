@@ -1,0 +1,428 @@
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.mlr24.data-v-9112bed9 {
+  margin: 0 6.4vw;
+}
+.mlr12.data-v-9112bed9 {
+  margin: 0 3.2vw;
+}
+.mlr16.data-v-9112bed9 {
+  margin-left: 4.2666666667vw;
+  margin-right: 4.2666666667vw;
+}
+.mt24.data-v-9112bed9 {
+  margin-top: 6.4vw;
+}
+.mb24.data-v-9112bed9 {
+  margin-bottom: 6.4vw;
+}
+.ml24.data-v-9112bed9 {
+  margin-left: 6.4vw;
+}
+.mr24.data-v-9112bed9 {
+  margin-right: 3.2vw;
+}
+.mt12.data-v-9112bed9 {
+  margin-top: 3.2vw;
+}
+.mt16.data-v-9112bed9 {
+  margin-top: 4.2666666667vw;
+}
+.mt4.data-v-9112bed9 {
+  margin-top: 1.0666666667vw;
+}
+.mr6.data-v-9112bed9 {
+  margin-right: 1.6vw;
+}
+.ml12.data-v-9112bed9 {
+  margin-left: 3.2vw;
+}
+.mr12.data-v-9112bed9 {
+  margin-right: 3.2vw !important;
+}
+.p12.data-v-9112bed9 {
+  padding: 3.2vw;
+}
+.p24.data-v-9112bed9 {
+  padding: 6.4vw;
+}
+.p16.data-v-9112bed9 {
+  padding: 4.2666666667vw;
+}
+.plr16.data-v-9112bed9 {
+  padding-left: 4.2666666667vw;
+  padding-right: 4.2666666667vw;
+}
+.plr12.data-v-9112bed9 {
+  padding-left: 3.2vw;
+  padding-right: 3.2vw;
+}
+.plr6.data-v-9112bed9 {
+  padding-left: 1.6vw;
+  padding-right: 1.6vw;
+}
+.pl12.data-v-9112bed9 {
+  padding-left: 3.2vw;
+}
+.ptb12.data-v-9112bed9 {
+  padding-top: 3.2vw;
+  padding-bottom: 3.2vw;
+}
+.ptb16.data-v-9112bed9 {
+  padding-top: 4.2666666667vw;
+  padding-bottom: 4.2666666667vw;
+}
+.br16.data-v-9112bed9 {
+  border-radius: 4.2666666667vw;
+}
+.br12.data-v-9112bed9 {
+  border-radius: 3.2vw;
+}
+.br100.data-v-9112bed9 {
+  border-radius: 100%;
+}
+.bgw.data-v-9112bed9 {
+  background: #ffffff;
+}
+.bgg.data-v-9112bed9 {
+  background-color: #F0F3F5;
+}
+.fz12.data-v-9112bed9 {
+  font-size: 3.2vw !important;
+}
+.fz14.data-v-9112bed9 {
+  font-size: 3.7333333333vw !important;
+}
+.fz16.data-v-9112bed9 {
+  font-size: 4.2666666667vw !important;
+}
+.fz20.data-v-9112bed9 {
+  font-size: 5.3333333333vw !important;
+}
+.fz28.data-v-9112bed9 {
+  font-size: 7.4666666667vw !important;
+}
+.fw.data-v-9112bed9 {
+  font-weight: bold;
+}
+.nfw.data-v-9112bed9 {
+  font-weight: normal !important;
+}
+.flex.data-v-9112bed9 {
+  display: flex;
+}
+.flex1.data-v-9112bed9 {
+  flex: 1;
+}
+.jsp.data-v-9112bed9 {
+  justify-content: space-between;
+}
+.jsa.data-v-9112bed9 {
+  justify-content: space-around;
+}
+.jc.data-v-9112bed9 {
+  justify-content: center;
+}
+.alc.data-v-9112bed9 {
+  align-items: center;
+}
+image.data-v-9112bed9 {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+.ovh.data-v-9112bed9 {
+  overflow: hidden;
+}
+.text-color.data-v-9112bed9 {
+  color: #333;
+}
+.text-color-666.data-v-9112bed9 {
+  color: #666;
+}
+.text-color-grey.data-v-9112bed9 {
+  color: #999;
+}
+.text-color-c.data-v-9112bed9 {
+  color: #E19559;
+}
+.bsb.data-v-9112bed9 {
+  box-sizing: border-box;
+}
+.lh22.data-v-9112bed9 {
+  line-height: 5.8666666667vw;
+}
+.lh40.data-v-9112bed9 {
+  line-height: 10.6666666667vw;
+}
+.lh34.data-v-9112bed9 {
+  line-height: 9.0666666667vw;
+}
+.line.data-v-9112bed9 {
+  border-top: 0.2666666667vw dashed #00618E !important;
+  height: 0;
+}
+.tc.data-v-9112bed9 {
+  text-align: center;
+}
+.flex40.data-v-9112bed9 {
+  flex: 0 0 40%;
+}
+.flex60.data-v-9112bed9 {
+  flex: 0 0 60%;
+}
+.flex55.data-v-9112bed9 {
+  flex: 0 0 55%;
+}
+.flex50.data-v-9112bed9 {
+  flex: 0 0 50%;
+}
+.flex70.data-v-9112bed9 {
+  flex: 0 0 70%;
+}
+.flex15.data-v-9112bed9 {
+  flex: 0 0 15%;
+}
+.flex80.data-v-9112bed9 {
+  flex: 0 0 80%;
+}
+.flex20.data-v-9112bed9 {
+  flex: 0 0 20%;
+}
+.flex25.data-v-9112bed9 {
+  flex: 0 0 25%;
+}
+.txt-color-ograng.data-v-9112bed9 {
+  color: #FF9933;
+}
+.txt-color-success.data-v-9112bed9 {
+  color: #00CC87;
+}
+.txt-color-blue.data-v-9112bed9 {
+  color: #00618E;
+}
+.pr.data-v-9112bed9 {
+  position: relative;
+}
+.pa.data-v-9112bed9 {
+  position: absolute;
+}
+.text-baseline.data-v-9112bed9 {
+  vertical-align: baseline;
+}
+.flex-bottom.data-v-9112bed9 {
+  display: flex;
+  align-items: flex-end;
+}
+.flex-stretch.data-v-9112bed9 {
+  display: flex;
+  align-items: stretch;
+}
+.dib.data-v-9112bed9 {
+  display: inline-block !important;
+}
+.card.data-v-9112bed9 {
+  background: linear-gradient(180deg, #FFFFFF 0%, #F8FBFF 100%);
+  border-radius: 4.2666666667vw;
+  border: 0.2666666667vw solid rgba(0, 97, 142, 0.1);
+  box-shadow: 0 1.0666666667vw 3.2vw rgba(0, 97, 142, 0.08);
+  padding: 5.3333333333vw;
+}
+.card.shadow-light.data-v-9112bed9 {
+  box-shadow: 0 0.5333333333vw 2.1333333333vw rgba(0, 97, 142, 0.05);
+}
+.card.shadow-heavy.data-v-9112bed9 {
+  box-shadow: 0 1.6vw 5.3333333333vw rgba(0, 97, 142, 0.12);
+}
+.btn.data-v-9112bed9 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 12.8vw;
+  line-height: 12.8vw;
+  border-radius: 6.4vw;
+  font-size: 4.2666666667vw;
+  font-weight: 600;
+  border: none;
+  transition: all 0.3s ease;
+}
+.btn.btn-primary.data-v-9112bed9 {
+  background: linear-gradient(135deg, #00618E 0%, #0085C9 100%);
+  color: #ffffff;
+  box-shadow: 0 1.0666666667vw 3.2vw rgba(0, 97, 142, 0.3);
+}
+.btn.btn-primary.data-v-9112bed9:active {
+  transform: translateY(1px);
+  box-shadow: 0 0.5333333333vw 1.6vw rgba(0, 97, 142, 0.2);
+}
+.btn.btn-secondary.data-v-9112bed9 {
+  background: linear-gradient(135deg, #E19559 0%, #FFB366 100%);
+  color: #ffffff;
+  box-shadow: 0 1.0666666667vw 3.2vw rgba(225, 149, 89, 0.3);
+}
+.btn.btn-secondary.data-v-9112bed9:active {
+  transform: translateY(1px);
+  box-shadow: 0 0.5333333333vw 1.6vw rgba(225, 149, 89, 0.2);
+}
+.btn.btn-outline.data-v-9112bed9 {
+  background: transparent;
+  color: #00618E;
+  border: 0.2666666667vw solid #00618E;
+}
+.btn.btn-outline.data-v-9112bed9:active {
+  background: rgba(0, 97, 142, 0.1);
+}
+.btn.disabled.data-v-9112bed9 {
+  background: #CCCCCC;
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.form-item.data-v-9112bed9 {
+  background-color: #F8FAFC;
+  border: 0.2666666667vw solid #E8EAED;
+  border-radius: 3.2vw;
+  padding: 4.2666666667vw;
+  margin-bottom: 4.2666666667vw;
+}
+.form-item .form-label.data-v-9112bed9 {
+  font-size: 3.7333333333vw;
+  font-weight: 500;
+  color: #333333;
+  display: block;
+  margin-bottom: 2.1333333333vw;
+}
+.form-item .form-input.data-v-9112bed9 {
+  font-size: 4.2666666667vw;
+  height: 6.4vw;
+  line-height: 6.4vw;
+  background-color: transparent;
+  width: 100%;
+}
+.form-item .placeholder.data-v-9112bed9 {
+  color: #999999;
+  font-size: 3.7333333333vw;
+}
+.section-title.data-v-9112bed9 {
+  font-size: 5.3333333333vw;
+  font-weight: bold;
+  color: #333333;
+  margin-bottom: 2.1333333333vw;
+}
+.section-title.with-desc.data-v-9112bed9 {
+  margin-bottom: 1.0666666667vw;
+}
+.section-desc.data-v-9112bed9 {
+  font-size: 3.2vw;
+  color: #999999;
+}
+.gap-4.data-v-9112bed9 {
+  gap: 1.0666666667vw;
+}
+.gap-8.data-v-9112bed9 {
+  gap: 2.1333333333vw;
+}
+.gap-12.data-v-9112bed9 {
+  gap: 3.2vw;
+}
+.gap-16.data-v-9112bed9 {
+  gap: 4.2666666667vw;
+}
+.gap-24.data-v-9112bed9 {
+  gap: 6.4vw;
+}
+.text-dominant.data-v-9112bed9 {
+  color: #00618E;
+}
+.text-secondary.data-v-9112bed9 {
+  color: #E19559;
+}
+.text-accent.data-v-9112bed9 {
+  color: #0085C9;
+}
+.bg-dominant.data-v-9112bed9 {
+  background-color: #00618E;
+}
+.bg-secondary.data-v-9112bed9 {
+  background-color: #E19559;
+}
+.bg-accent.data-v-9112bed9 {
+  background-color: #0085C9;
+}
+.bg-light.data-v-9112bed9 {
+  background-color: #F0F3F5;
+}
+
+/* 全局字体设置 */
+body.data-v-9112bed9, page.data-v-9112bed9, .uni-page-body.data-v-9112bed9, .uni-page-head.data-v-9112bed9 {
+  font-family: "HarmonyOS Sans SC-Regular", "HarmonyOS Sans SC", sans-serif;
+  font-weight: 400;
+}
+
+/* 确保所有文本元素都继承全局字体 */
+text.data-v-9112bed9, view.data-v-9112bed9, button.data-v-9112bed9, input.data-v-9112bed9, textarea.data-v-9112bed9 {
+  font-family: inherit;
+  font-weight: inherit;
+}
+
+/* 刘海屏适配 - 通过JS动态设置CSS变量 */
+.data-v-9112bed9:root {
+  --status-bar-height: 20px;
+  /* 默认值，会被JS覆盖 */
+  --nav-bar-height: 44px;
+  /* 默认导航栏高度 */
+}
+
+/* 刘海屏适配工具类 */
+.safe-area-top.data-v-9112bed9 {
+  padding-top: env(safe-area-inset-top);
+}
+.safe-area-bottom.data-v-9112bed9 {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.safe-area-left.data-v-9112bed9 {
+  padding-left: env(safe-area-inset-left);
+}
+.safe-area-right.data-v-9112bed9 {
+  padding-right: env(safe-area-inset-right);
+}
+
+/* 状态栏占位 - 用于需要精确控制的情况 */
+.status-bar-placeholder.data-v-9112bed9 {
+  width: 100%;
+  height: var(--status-bar-height, 20px);
+}
+
+/* 导航栏安全区域 */
+.nav-safe-area.data-v-9112bed9 {
+  padding-top: calc(var(--status-bar-height, 20px) + var(--nav-bar-height, 44px));
+}
+.u-overlay.data-v-9112bed9 {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+}

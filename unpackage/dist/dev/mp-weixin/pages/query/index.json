@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "录取查询",
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "u-icon": "../../uni_modules/uview-plus/components/u-icon/u-icon",
+    "u-modal": "../../uni_modules/uview-plus/components/u-modal/u-modal"
+  }
+}

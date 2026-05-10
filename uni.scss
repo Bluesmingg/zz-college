@@ -458,3 +458,49 @@ image {
 .bg-light { background-color: $cus-color-light; }
 
 @import '@/uni_modules/uview-plus/theme.scss';
+
+/* 全局字体设置 */
+body, page, .uni-page-body, .uni-page-head {
+  font-family: 'HarmonyOS Sans SC-Regular', 'HarmonyOS Sans SC', sans-serif;
+  font-weight: 400;
+}
+
+/* 确保所有文本元素都继承全局字体 */
+text, view, button, input, textarea {
+  font-family: inherit;
+  font-weight: inherit;
+}
+
+/* 刘海屏适配 - 通过JS动态设置CSS变量 */
+:root {
+  --status-bar-height: 20px; /* 默认值，会被JS覆盖 */
+  --nav-bar-height: 44px; /* 默认导航栏高度 */
+}
+
+/* 刘海屏适配工具类 */
+.safe-area-top {
+  padding-top: env(safe-area-inset-top);
+}
+
+.safe-area-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.safe-area-left {
+  padding-left: env(safe-area-inset-left);
+}
+
+.safe-area-right {
+  padding-right: env(safe-area-inset-right);
+}
+
+/* 状态栏占位 - 用于需要精确控制的情况 */
+.status-bar-placeholder {
+  width: 100%;
+  height: var(--status-bar-height, 20px);
+}
+
+/* 导航栏安全区域 */
+.nav-safe-area {
+  padding-top: calc(var(--status-bar-height, 20px) + var(--nav-bar-height, 44px));
+}

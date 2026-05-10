@@ -1,0 +1,141 @@
+
+.page.data-v-78173e68 {
+  width: 100%;
+  min-height: 100vh;
+  background: #164596;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: calc(120rpx + env(safe-area-inset-bottom));
+}
+.status-bar.data-v-78173e68 {
+  width: 100%;
+  background: #164596;
+}
+.header-area.data-v-78173e68 {
+  background: #164596;
+  flex-shrink: 0;
+}
+.status-bar-placeholder.data-v-78173e68 {
+  width: 100%;
+  background: #164596;
+}
+.header.data-v-78173e68 {
+  padding: 20rpx 32rpx 28rpx;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.header-title.data-v-78173e68 {
+  font-size: 36rpx;
+  color: #FFFFFF;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* ============================== */
+/* 🔥 核心修复：背景全屏铺满 */
+/* ============================== */
+.content.data-v-78173e68 {
+  flex: 1;
+  border-radius: 40rpx 40rpx 0 0;
+  overflow: hidden;
+  position: relative;
+  background: transparent;
+}
+.bg-content.data-v-78173e68 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  object-fit: cover;
+}
+.content-inner.data-v-78173e68 {
+  position: relative;
+  z-index: 1;
+  padding: 28rpx 32rpx;
+}
+
+/* 联系容器 */
+.contact-container.data-v-78173e68 {
+  display: flex;
+  flex-direction: column;
+}
+
+/* 每个联系栏目 */
+.contact-item.data-v-78173e68 {
+  padding: 34rpx 0 20rpx 0; /* 距离顶部17px = 34rpx，底部10px = 20rpx */
+}
+
+/* 栏目标题 */
+.item-title.data-v-78173e68 {
+  margin-bottom: 16rpx;
+}
+.title-text.data-v-78173e68 {
+  font-size: 14px;
+  color: #3D3D3D;
+  font-weight: 700;
+  line-height: 16px;
+  font-family: 'HarmonyOS Sans SC', sans-serif;
+}
+
+/* 左右结构的内容行 */
+.item-content-row.data-v-78173e68 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* 单行内容 */
+.item-content-single.data-v-78173e68 {
+  display: flex;
+}
+
+/* 内容文字 */
+.content-text.data-v-78173e68 {
+  flex: 1;
+  margin-right: 12rpx;
+}
+.content-detail.data-v-78173e68 {
+  font-weight: 400;
+  font-size: 12px;
+  color: #3D3D3D;
+  line-height: 14px;
+  font-family: 'HarmonyOS Sans SC', sans-serif;
+}
+
+/* 网址特殊样式 */
+.url-text.data-v-78173e68 {
+  text-decoration: underline;
+}
+
+/* 操作按钮 */
+.action-button.data-v-78173e68 {
+  width: 63px;
+  height: 21px;
+  background: #1C56BB;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+.action-icon.data-v-78173e68 {
+  width: 16px;
+  height: 16px;
+}
+.action-text.data-v-78173e68 {
+  font-size: 12px;
+  color: #FFFFFF;
+  font-weight: 500;
+  font-family: 'HarmonyOS Sans SC', sans-serif;
+}
+
+/* 分割线 */
+.divider.data-v-78173e68 {
+  height: 1px;
+  background: #E5E5E5;
+  margin: 20rpx 0 0 0;
+}

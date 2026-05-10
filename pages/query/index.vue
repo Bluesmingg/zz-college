@@ -335,13 +335,6 @@
 				})
 			},
 			
-			// 跳转到联系方式页面
-			navigateToContact() {
-				uni.navigateTo({
-					url: '/pages/contact/detail'
-				})
-			},
-			
 			// 跳转到官网
 			navigateToWebsite() {
 				uni.navigateTo({

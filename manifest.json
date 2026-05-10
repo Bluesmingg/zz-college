@@ -50,13 +50,18 @@
     "quickapp" : {},
     /* 小程序特有相关 */
     "mp-weixin" : {
-        "appid" : "wxb83e7a57535c2535",
+        "appid" : "wx3e3eb42279f63bda",
         "setting" : {
             "urlCheck" : false,
             "es6" : true,
-            "minified" : true
+            "minified" : true,
+            "lazyCodeLoading" : "requiredComponents",
+            "enhance" : true,
+            "style" : "v2"
         },
         "usingComponents" : true,
+        "lazyCodeLoading" : "requiredComponents",
+        "componentFramework" : "glass-easel",
         // 关键配置：声明需要使用的隐私接口
         "requiredPrivateInfos" : [ "chooseLocation", "getLocation" ]
     },

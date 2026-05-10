@@ -1,0 +1,46 @@
+
+.page.data-v-d9d075a5 {
+  width: 100%;
+  min-height: 100vh;
+  background: #164596;
+  display: flex;
+  flex-direction: column;
+}
+.status-bar.data-v-d9d075a5 {
+  width: 100%;
+  background: #164596;
+}
+
+/* 自定义顶部标题区域 */
+.custom-header.data-v-d9d075a5 {
+  width: 100%;
+  background: #164596;
+}
+.custom-header-inner.data-v-d9d075a5 {
+  padding: 40rpx 32rpx 28rpx;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+.back-btn.data-v-d9d075a5 {
+  width: 60rpx;
+  height: 60rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.back-icon.data-v-d9d075a5 {
+  width: 40rpx;
+  height: 40rpx;
+}
+.header-placeholder.data-v-d9d075a5 {
+  width: 60rpx;
+}
+.custom-header-title.data-v-d9d075a5 {
+  font-size: 36rpx;
+  color: #FFFFFF;
+  font-weight: 700;
+  text-align: center;
+  font-family: 'HarmonyOS Sans SC', sans-serif;
+}

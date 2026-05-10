@@ -1,18 +1,11 @@
 <template>
 	<view class="content">
-		sdddd Ææ¹Ö¿©£¡
+		sdddd æŠ¥åç®¡ç†
 	</view>
-	
-	<tabbar :value="3"/>
 </template>
 
 <script>
-	import tabbar from '../../wxcomponents/tabBars'
 	export default {
-		// ×¢²á×é¼ş
-		components: {
-			tabbar
-		},
 		data() {
 			return {
 				title: 'Hello'
@@ -24,10 +17,10 @@
 		methods: {
 
 		},
-		// ×Ô¶¨Òå·ÖÏíÄÚÈİ
+		// è‡ªå®šä¹‰åˆ†äº«å†…å®¹
 		onShareAppMessage(res) {
 		},
-		// ÈôĞèÒªÖ§³Ö·ÖÏíµ½ÅóÓÑÈ¦£¨Î¢ĞÅĞ¡³ÌĞò 2.11.3+£©
+		// è‹¥éœ€è¦æ”¯æŒåˆ†äº«åˆ°æœ‹å‹åœˆï¼ˆå¾®ä¿¡å°ç¨‹åº 2.11.3+ï¼‰
 		onShareTimeline() {
 		}
 	}

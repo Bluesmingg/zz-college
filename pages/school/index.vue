@@ -1,17 +1,11 @@
 <template>
 	<view class="content">
 		学校
-		<tabbar :value="2"/>
 	</view>
 </template>
 
 <script>
-	import tabbar from '../../wxcomponents/tabBars'
 	export default {
-		// 注册组件
-		components: {
-			tabbar
-		},
 		data() {
 			return {
 				title: 'Hello'

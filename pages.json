@@ -22,41 +22,38 @@
 			}
 		},
 		{
-			"path": "pages/mine/index",
-			"style": {
-				"navigationBarTitleText": "我的",
-				"navigationStyle": "custom"
-			}
-		},
-		{
-			"path": "pages/majors/index",
-			"style": {
-				"navigationBarTitleText": "学校专业",
-				"navigationStyle": "custom"
-			}
-		},
-		{
 			"path": "pages/majorsInfo/index",
 			"style": {
 				"navigationBarTitleText": "专业介绍"
 			}
 		},
+	
 		{
-			"path": "pages/article/index",
+			"path": "pages/article/detail",
 			"style": {
-				"navigationBarTitleText": "文章详情"
+				"navigationBarTitleText": "文章详情",
+				"navigationStyle": "custom"
 			}
 		},
 		{
-			"path": "pages/admission/index",
+			"path": "pages/brochure/detail",
 			"style": {
-				"navigationBarTitleText": "招生政策"
+				"navigationBarTitleText": "招生简章",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/brochure/content",
+			"style": {
+				"navigationBarTitleText": "招生简章详情",
+				"navigationStyle": "custom"
 			}
 		},
 		{
 			"path": "pages/history/index",
 			"style": {
-				"navigationBarTitleText": "历年分数"
+				"navigationBarTitleText": "历年分数",
+				"navigationStyle": "custom"
 			}
 		},
 		{
@@ -69,22 +66,7 @@
 		{
 			"path": "pages/plan/index",
 			"style": {
-				"navigationBarTitleText": "招生计划"
-			}
-		},
-		{
-			"path": "pages/verify/index",
-			"style": {
-				"navigationBarTitleText": "人身核验",
-				"usingComponents": {
-					"verify-mp": "/wxcomponents/verify_mpsdk/indexCom"
-				}
-			}
-		},
-		{
-			"path": "pages/contact/detail",
-			"style": {
-				"navigationBarTitleText": "联系招办",
+				"navigationBarTitleText": "招生计划",
 				"navigationStyle": "custom"
 			}
 		},
@@ -100,12 +82,7 @@
 				"navigationBarTitleText": "校园风光"
 			}
 		},
-		{
-			"path": "pages/landscape/test",
-			"style": {
-				"navigationBarTitleText": "加载中"
-			}
-		},
+		
 		{
 			"path": "pages/questions/index",
 			"style": {
@@ -119,13 +96,13 @@
 				"navigationBarTitleText": "webview"
 			}
 		},
-		{
-			"path": "pages/majorsInfo/list",
-			"style": {
-				"navigationBarTitleText": "院系专业",
-				"navigationStyle": "custom"
-			}
-		},
+		// {
+		// 	"path": "pages/majorsInfo/list",
+		// 	"style": {
+		// 		"navigationBarTitleText": "院系专业",
+		// 		"navigationStyle": "custom"
+		// 	}
+		// },
 		{
 			"path": "pages/majors/indexDetail",
 			"style": {
@@ -133,21 +110,9 @@
 			}
 		},
 		{
-			"path": "pages/video/index",
+			"path": "pages/admission/index",
 			"style": {
-				"navigationBarTitleText": "加载中"
-			}
-		},
-		{
-			"path": "pages/majorsInfo/listTabbar",
-			"style": {
-				"navigationBarTitleText": "学院专业"
-			}
-		},
-		{
-			"path": "pages/admission/list",
-			"style": {
-				"navigationBarTitleText": "加载中"
+				"navigationStyle": "custom"
 			}
 		},
 		{
@@ -159,13 +124,104 @@
 		{
 			"path": "pages/QA/index",
 			"style": {
-				"navigationBarTitleText": "智能答疑"
+				"navigationBarTitleText": "智能答疑",
+				"navigationStyle": "custom"
+			}
+		},
+
+		{
+			"path": "pages/appointment/index",
+			"style": {
+				"navigationBarTitleText": "进校预约",
+				"navigationStyle": "custom"
 			}
 		},
 		{
-			"path": "pages/webview/index",
+			"path": "pages/admission-query/index",
 			"style": {
-				"navigationBarTitleText": "加载中"
+				"navigationBarTitleText": "录取查询",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/admission-result/index",
+			"style": {
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/video/index",
+			"style": {
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/video/player",
+			"style": {
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/major/index",
+			"style": {
+				"navigationBarTitleText": "院系专业",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/college/detail",
+			"style": {
+				"navigationBarTitleText": "学院概况",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/college/major-detail",
+			"style": {
+				"navigationBarTitleText": "专业详情",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/charm/index",
+			"style": {
+				"navigationBarTitleText": "魅力南院",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/people/index",
+			"style": {
+				"navigationBarTitleText": "南院人物",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/people/detail",
+			"style": {
+				"navigationBarTitleText": "人物详情",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/privacy/index",
+			"style": {
+				"navigationBarTitleText": "隐私政策",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/agreement/index",
+			"style": {
+				"navigationBarTitleText": "用户服务协议",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/panorama/index",
+			"style": {
+				"navigationBarTitleText": "全景校园",
+				"navigationStyle": "custom"
 			}
 		}
 	],
@@ -177,7 +233,8 @@
 	},
 	"uniIdRouter": {},
 	"tabBar": {
-		"color": "#333333",
+		"custom": true,
+		"color": "#8a8a8a",
 		"selectedColor": "#00618E",
 		"borderStyle": "black",
 		"backgroundColor": "#ffffff",
@@ -187,29 +244,29 @@
 			"selectedIconPath": "static/image/home-select.png",
 			"text": "首页"
 		}, {
-			"pagePath": "pages/majorsInfo/listTabbar",
-			"iconPath": "/static/image/major.png",
-			"selectedIconPath": "/static/image/major-select.png",
-			"text": "学院专业"
-		}, 
-		{
-			"pagePath": "pages/QA/index",
-			"iconPath": "/static/image/status.png",
-			"selectedIconPath": "/static/image/status-select.png",
-			"text": ""
+			"pagePath": "pages/school/info",
+			"iconPath": "static/image/major.png",
+			"selectedIconPath": "static/image/major-select.png",
+			"text": "走进南院"
 		}, {
-			"pagePath": "pages/mine/index",
-			"iconPath": "/static/image/mine.png",
-			"selectedIconPath": "/static/image/mine-select.png",
-			"text": "我的"
+			"pagePath": "pages/admission-query/index",
+			"iconPath": "static/image/status.png",
+			"selectedIconPath": "static/image/status-select.png",
+			"text": "录取查询"
+		}, {
+			"pagePath": "pages/contact/index",
+			"iconPath": "static/image/mine.png",
+			"selectedIconPath": "static/image/mine-select.png",
+			"text": "联系我们"
 		}]
 	},
 	"easycom": {
 		"autoscan": true,
 		"custom": {
-			"^u--(.*)": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue",
-			"^up-(.*)": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue",
-			"^u-([^-].*)": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue"
+			"^u--(form|input)$": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue",
+			"^up-(empty|search)$": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue",
+			"^u-(sticky|tabs|icon|modal|button|navbar|form-item)$": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue",
+			"^custom-tabbar$": "@/components/custom-tabbar/custom-tabbar.vue"
 		}
 	}
 }

@@ -1,8 +1,19 @@
 <template>
-	<web-view v-if="isTime" src="https://injoy.hotel-ai.com/intelligentAssistant/#/?from=zsb20250028#2"></web-view>
-	<view class="page p16" v-else>
-		<!-- <image mode="widthFix" class="school-logo" src="https://app.gxhuizhao.com/app-api/cms/cdn/getCdnUrlParam?path=/20250722/mini-program-home-logo-kj_1753172858482.png" alt="" /> -->
-		<view class="" v-html="$formatRichTextImage(detail)"></view>
+	<web-view v-if="isShowWebView" src="https://answer1.eol.cn/fillmess/index?id=3394&smallprogram=schoolMinlpgms&ealocation="></web-view>
+	<view class="page" v-else>
+		<!-- 状态栏占位 -->
+		<view class="status-bar" :style="{ height: statusBarHeight + 'px' }"></view>
+		
+		<!-- 自定义顶部标题区域 -->
+		<view class="custom-header">
+			<view class="custom-header-inner">
+				<view class="back-btn" @click="goBack">
+					<image class="back-icon" src="/static/image/返回.png" mode="aspectFit" />
+				</view>
+				<text class="custom-header-title">智能答疑</text>
+				<view class="header-placeholder"></view>
+			</view>
+		</view>
 	</view>
 </template>
 
@@ -13,26 +24,32 @@
 			return {
 				title: 'Hello',
 				detail: '',
-				isTime: false
+				isShowWebView: false,
+				statusBarHeight: 0,
+				activeTab: 0,
+				questionList: [
+					'南宁学院的校园环境怎么样？',
+					'学校有哪些热门专业？',
+					'学校的住宿条件如何？',
+					'学费标准是多少？',
+					'学校的就业率如何？'
+				]
 			}
 		},
 		onLoad() {
-			let isTime = 1764378000 * 1000, currentTime = (new Date()).getTime()
-			this.isTime = currentTime > isTime
-			if (currentTime < isTime) {
+			const systemInfo = uni.getSystemInfoSync()
+			this.statusBarHeight = systemInfo.statusBarHeight || 20
+	
+			const targetTime = new Date("2026-05-11T20:00:00+08:00").getTime();
+			const now = Date.now();
+      
+			this.isShowWebView = now >= targetTime;
+
+			if (!this.isShowWebView) {
 				this.getData()
-				
 			}
-			uni.setNavigationBarTitle({
-				title: currentTime > isTime ? '智能问答':'学校概况'
-			})
-			
 		},
 		methods: {
-			// 实例
-			handleClick: throttle((txt, e) => {
-				console.log('原谅：', txt)
-			}, 300),
 			async getData() {
 				try {					
 					const res = await this.$http.get('/app-api/cms/introduction/getJsonUrl', {tenantId: 1})
@@ -45,6 +62,15 @@
 				} catch (err) {
 					console.log(`函数error:`, err)
 				}
+			},
+			goBack() {
+				uni.navigateBack({
+					fail: () => {
+						uni.switchTab({
+							url: '/pages/index/index'
+						})
+					}
+				})
 			}
 		},
 		// 自定义分享内容
@@ -56,36 +82,56 @@
 	}
 </script>
 
-<style>
-	.content {
-		display: flex;
-		flex-direction: column;
-		align-items: center;
-		justify-content: center;
-	}
+<style scoped>
+.page {
+  width: 100%;
+  min-height: 100vh;
+  background: #164596;
+  display: flex;
+  flex-direction: column;
+}
 
-	.logo {
-		height: 200rpx;
-		width: 200rpx;
-		margin-top: 200rpx;
-		margin-left: auto;
-		margin-right: auto;
-		margin-bottom: 50rpx;
-	}
+.status-bar {
+  width: 100%;
+  background: #164596;
+}
 
-	.text-area {
-		display: flex;
-		justify-content: center;
-	}
+/* 自定义顶部标题区域 */
+.custom-header {
+  width: 100%;
+  background: #164596;
+}
 
-	.title {
-		font-size: 36rpx;
-		color: #8f8f94;
-	}
-</style>
-<style scoped lang="scss">
-    page {
-        padding-bottom: 140rpx;
+.custom-header-inner {
+  padding: 40rpx 32rpx 28rpx;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
 
-    }
+.back-btn {
+  width: 60rpx;
+  height: 60rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.back-icon {
+  width: 40rpx;
+  height: 40rpx;
+}
+
+.header-placeholder {
+  width: 60rpx;
+}
+
+.custom-header-title {
+  font-size: 36rpx;
+  color: #FFFFFF;
+  font-weight: 700;
+  text-align: center;
+  font-family: 'HarmonyOS Sans SC', sans-serif;
+}
 </style>

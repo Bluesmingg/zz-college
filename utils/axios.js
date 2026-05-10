@@ -1,9 +1,19 @@
 // utils/axios.js
 import axios from 'axios';
 
+// 环境配置
+const ENV_CONFIG = {
+  // development: 'http://10.126.126.2:48080',
+  development: 'https://app.gxhuizhao.com',
+  production: 'https://app.gxhuizhao.com',
+};
+
+// 当前环境的baseURL
+const baseURL = ENV_CONFIG[process.env.NODE_ENV || 'development'];
+
 // 创建 axios 实例
 const axiosInstance = axios.create({
-  baseURL: 'http://chuantou.e-travelnote.com', // 你的 API 基础路径
+  baseURL: baseURL, // 根据环境自动切换
   timeout: 5000, // 请求超时时间
   headers: {
     'Content-Type': 'application/json'
@@ -16,7 +26,7 @@ axiosInstance.interceptors.request.use(
     // 在发送请求之前做些什么
     // 例如：添加统一的请求头
     config.headers['Authorization'] = `Bearer dd93f79a-1478-4aa9-9c81-728dee042ea3`;
-	config.headers['tenant-id'] = 1
+	config.headers['tenant-id'] = 167
     return config;
   },
   (error) => {

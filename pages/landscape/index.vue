@@ -73,12 +73,12 @@ export default {
                 const ratio = Math.random() * 0.6 + 0.7; // 0.7-1.3之间
                 const width = 100;
                 const height = Math.floor(width / ratio);
-                this.mockImages.push({
-                    id: i,
-					url: `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='${width}' height='${height}'%3E%3Crect width='100%25' height='100%25' fill='%23f8f9fa'/%3E%3Cpath d='M0 0 L400 300 M400 0 L0 300' stroke='%23e9ecef' stroke-width='1'/%3E%3C/svg%3E`,
+                // this.mockImages.push({
+                    // id: i,
+					// url: `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='${width}' height='${height}'%3E%3Crect width='100%25' height='100%25' fill='%23f8f9fa'/%3E%3Cpath d='M0 0 L400 300 M400 0 L0 300' stroke='%23e9ecef' stroke-width='1'/%3E%3C/svg%3E`,
                     // url: `https://picsum.photos/seed/image${i}/${width}/${height}`,
-                    likes: Math.floor(Math.random() * 1000)
-                });
+                    // likes: Math.floor(Math.random() * 1000)
+                // });
             }
         },
         

@@ -1,0 +1,1 @@
+<view class="custom-tabbar data-v-51c48e3c"><view wx:for="{{a}}" wx:for-item="item" wx:key="e" class="{{['tab-item', 'data-v-51c48e3c', item.d && 'side-item']}}" bindtap="{{item.f}}"><image class="tab-icon data-v-51c48e3c" src="{{item.a}}" mode="aspectFit"/><text class="{{['tab-text', 'data-v-51c48e3c', item.c && 'active']}}">{{item.b}}</text></view></view>

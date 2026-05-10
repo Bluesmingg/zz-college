@@ -1,0 +1,82 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/query/index",
+    "pages/school/info",
+    "pages/majorsInfo/index",
+    "pages/article/detail",
+    "pages/brochure/detail",
+    "pages/brochure/content",
+    "pages/history/index",
+    "pages/contact/index",
+    "pages/plan/index",
+    "pages/notice/index",
+    "pages/landscape/index",
+    "pages/questions/index",
+    "pages/mine/webview",
+    "pages/majors/indexDetail",
+    "pages/admission/index",
+    "pages/enrollment/index",
+    "pages/QA/index",
+    "pages/appointment/index",
+    "pages/admission-query/index",
+    "pages/admission-result/index",
+    "pages/video/index",
+    "pages/video/player",
+    "pages/major/index",
+    "pages/college/detail",
+    "pages/college/major-detail",
+    "pages/charm/index",
+    "pages/people/index",
+    "pages/people/detail",
+    "pages/privacy/index",
+    "pages/agreement/index",
+    "pages/panorama/index"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "uni-app",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "tabBar": {
+    "custom": true,
+    "color": "#8a8a8a",
+    "selectedColor": "#00618E",
+    "borderStyle": "black",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "iconPath": "static/image/home.png",
+        "selectedIconPath": "static/image/home-select.png",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/school/info",
+        "iconPath": "static/image/major.png",
+        "selectedIconPath": "static/image/major-select.png",
+        "text": "走进南院"
+      },
+      {
+        "pagePath": "pages/admission-query/index",
+        "iconPath": "static/image/status.png",
+        "selectedIconPath": "static/image/status-select.png",
+        "text": "录取查询"
+      },
+      {
+        "pagePath": "pages/contact/index",
+        "iconPath": "static/image/mine.png",
+        "selectedIconPath": "static/image/mine-select.png",
+        "text": "联系我们"
+      }
+    ]
+  },
+  "lazyCodeLoading": "requiredComponents",
+  "componentFramework": "glass-easel",
+  "requiredPrivateInfos": [
+    "chooseLocation",
+    "getLocation"
+  ],
+  "usingComponents": {}
+}
