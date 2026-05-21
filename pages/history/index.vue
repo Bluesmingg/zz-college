@@ -236,10 +236,10 @@ export default {
     },
     // 初始化默认值
     initDefaultValues() {
-      // 设置默认年份：2025
+      // 设置默认年份：取最新一年（年份列表按数字降序排列）
       if (this.yearOptions.length > 0) {
-        const defaultYear = this.yearOptions.find(item => String(item) === '2025') || this.yearOptions[0]
-        this.yearPlan = defaultYear
+        const sortedYears = [...this.yearOptions].sort((a, b) => Number(b) - Number(a))
+        this.yearPlan = sortedYears[0]
       }
       // 设置默认地区：广西壮族自治区
       if (this.areaOptions.length > 0) {

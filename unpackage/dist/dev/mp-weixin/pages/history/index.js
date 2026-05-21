@@ -81,8 +81,8 @@ const _sfc_main = {
     // 初始化默认值
     initDefaultValues() {
       if (this.yearOptions.length > 0) {
-        const defaultYear = this.yearOptions.find((item) => String(item) === "2025") || this.yearOptions[0];
-        this.yearPlan = defaultYear;
+        const sortedYears = [...this.yearOptions].sort((a, b) => Number(b) - Number(a));
+        this.yearPlan = sortedYears[0];
       }
       if (this.areaOptions.length > 0) {
         const defaultArea = this.areaOptions.find((item) => item === "广西壮族自治区") || this.areaOptions[0];

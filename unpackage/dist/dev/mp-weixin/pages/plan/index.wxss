@@ -79,10 +79,11 @@
 
 /* 筛选栏 */
 .filter-wrapper.data-v-d8d50c43 {
-  height: 76rpx;
+  height: auto;
+  min-height: 76rpx;
   background: #FFFFFF;
   border-radius: 20rpx;
-  padding: 0 24rpx;
+  padding: 20rpx 24rpx;
   margin-bottom: 40rpx;
   display: flex;
   align-items: center;
@@ -101,14 +102,17 @@
 .filter-icon.data-v-d8d50c43 {
   width: 32rpx;
   height: 32rpx;
+  flex-shrink: 0;
 }
 .filter-text.data-v-d8d50c43 {
+  width: 382rpx;
   font-family: HarmonyOS Sans SC;
   font-weight: 700;
   font-size: 24rpx;
   color: #1C56BB;
-  line-height: 28rpx;
-  white-space: nowrap;
+  line-height: 36rpx;
+  word-wrap: break-word;
+  white-space: normal;
 }
 .search-box.data-v-d8d50c43 {
   width: 192rpx;

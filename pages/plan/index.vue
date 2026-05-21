@@ -265,10 +265,10 @@ export default {
     },
     // 初始化默认值
     initDefaultValues() {
-      // 设置默认年份：2025
+      // 设置默认年份：取最新一年（年份列表按数字降序排列）
       if (this.yearOptions.length > 0) {
-        const defaultYear = this.yearOptions.find(item => String(item) === '2025') || this.yearOptions[0]
-        this.selectedYear = defaultYear
+        const sortedYears = [...this.yearOptions].sort((a, b) => Number(b) - Number(a))
+        this.selectedYear = sortedYears[0]
       }
       // 设置默认地区：广西壮族自治区
       if (this.areaOptions.length > 0) {
@@ -564,10 +564,11 @@ export default {
 
 /* 筛选栏 */
 .filter-wrapper {
-  height: 76rpx;
+  height: auto;
+  min-height: 76rpx;
   background: #FFFFFF;
   border-radius: 20rpx;
-  padding: 0 24rpx;
+  padding: 20rpx 24rpx;
   margin-bottom: 40rpx;
   display: flex;
   align-items: center;
@@ -586,14 +587,17 @@ export default {
 .filter-icon {
   width: 32rpx;
   height: 32rpx;
+  flex-shrink: 0;
 }
 .filter-text {
+  width: 382rpx;
   font-family: HarmonyOS Sans SC;
   font-weight: 700;
   font-size: 24rpx;
   color: #1C56BB;
-  line-height: 28rpx;
-  white-space: nowrap;
+  line-height: 36rpx;
+  word-wrap: break-word;
+  white-space: normal;
 }
 .search-box {
   width: 192rpx;
